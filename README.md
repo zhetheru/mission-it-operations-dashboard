@@ -151,6 +151,3 @@ The included test verifies that the KPI layer correctly counts inventory excepti
 - Add SLA breach alerts, scheduled reporting, and GitHub Actions CI.
 - Deploy in a hardened environment with secret management and centralized logging.
 
-## 13. Resume-ready bullet
-
-> Built an IT asset and incident-management dashboard using Python, SQLite, Streamlit, and Plotly to monitor 500 simulated mission devices, ticket severity, warranty risk, inventory compliance, and service-resolution KPIs; generated operational recommendations and exportable exception reports to improve accountability and response time.
