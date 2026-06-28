@@ -1,0 +1,11 @@
+# Web application framework for the interactive dashboard.
+streamlit>=1.40
+
+# Tabular data loading, cleaning, grouping, and export.
+pandas>=2.1
+
+# Interactive charts embedded in Streamlit.
+plotly>=5.18
+
+# Test runner for verifying KPI calculations.
+pytest>=8.0

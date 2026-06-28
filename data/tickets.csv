@@ -1,0 +1,211 @@
+ticket_id,asset_id,site,section,device_type,issue_type,severity,status,opened_at,resolved_at,resolution_hours,assigned_group,recurring_issue
+INC-00001,MIT-0227,Mission Summit,Management,Laptop,Mobile device management,Critical,Resolved,2026-06-07 08:00:00,2026-06-07 14:54:00,6.9,Security Operations,False
+INC-00002,MIT-0275,Mission Meridian,Medical,Laptop,VPN access,Low,Resolved,2026-04-25 16:00:00,2026-04-27 05:54:00,37.9,Endpoint Support,True
+INC-00003,MIT-0483,Mission Meridian,Facilities,Laptop,Printer outage,Medium,Resolved,2026-06-22 09:00:00,2026-06-23 17:06:00,32.1,Network Operations,False
+INC-00004,MIT-0448,Mission Meridian,Regional Security,Printer,Hardware failure,Critical,Resolved,2026-03-12 23:00:00,2026-03-13 07:00:00,8.0,Network Operations,False
+INC-00005,MIT-0083,Mission Summit,Public Diplomacy,Mobile Phone,Authentication,High,Resolved,2026-05-22 21:00:00,2026-05-24 04:30:00,31.5,Endpoint Support,False
+INC-00006,MIT-0198,Mission Atlas,Facilities,Laptop,Authentication,High,Resolved,2026-01-11 11:00:00,2026-01-12 05:12:00,18.2,Endpoint Support,False
+INC-00007,MIT-0378,Mission Meridian,Medical,Laptop,Network latency,High,Open,2026-04-09 15:00:00,,,Endpoint Support,False
+INC-00008,MIT-0456,Mission Meridian,Public Diplomacy,Printer,Hardware failure,Low,Resolved,2026-05-25 20:00:00,2026-05-27 11:24:00,39.4,Security Operations,False
+INC-00009,MIT-0110,Mission Northstar,Political-Economic,Laptop,Printer outage,High,Resolved,2026-06-11 03:00:00,2026-06-11 21:00:00,18.0,Service Desk,True
+INC-00010,MIT-0492,Mission Summit,Public Diplomacy,Laptop,Radio battery,Medium,Resolved,2026-05-20 12:00:00,2026-05-21 07:24:00,19.4,Service Desk,False
+INC-00011,MIT-0090,Mission Meridian,Consular,Radio,Mobile device management,Medium,Resolved,2026-02-08 21:00:00,2026-02-09 07:18:00,10.3,Service Desk,False
+INC-00012,MIT-0050,Mission Northstar,Political-Economic,Laptop,Printer outage,Medium,In Progress,2026-01-31 02:00:00,,,Network Operations,False
+INC-00013,MIT-0253,Mission Summit,Consular,Laptop,Mobile device management,Medium,Resolved,2026-03-26 22:00:00,2026-03-28 02:48:00,28.8,Endpoint Support,False
+INC-00014,MIT-0288,Mission Atlas,Medical,Laptop,Network latency,Medium,Resolved,2026-01-18 14:00:00,2026-01-19 23:36:00,33.6,Service Desk,False
+INC-00015,MIT-0190,Mission Northstar,Political-Economic,Network Device,VPN access,Medium,Resolved,2025-12-30 13:00:00,2025-12-31 19:24:00,30.4,Network Operations,False
+INC-00016,MIT-0160,Mission Meridian,Political-Economic,Mobile Phone,Malware alert,Medium,Resolved,2026-01-28 21:00:00,2026-01-29 09:36:00,12.6,Endpoint Support,False
+INC-00017,MIT-0041,Mission Atlas,Consular,Laptop,Mobile device management,Low,Awaiting User,2026-03-10 23:00:00,,,Endpoint Support,False
+INC-00018,MIT-0216,Mission Northstar,Management,Laptop,Mobile device management,Low,Resolved,2026-05-07 02:00:00,2026-05-08 23:30:00,45.5,Security Operations,False
+INC-00019,MIT-0094,Mission Summit,Public Diplomacy,Mobile Phone,VPN access,Critical,Resolved,2026-02-23 11:00:00,2026-02-23 19:00:00,8.0,Network Operations,False
+INC-00020,MIT-0370,Mission Summit,Public Diplomacy,Radio,Mobile device management,Low,Resolved,2026-03-20 09:00:00,2026-03-22 10:42:00,49.7,Network Operations,False
+INC-00021,MIT-0319,Mission Harbor,Management,Radio,Radio battery,High,Resolved,2026-01-31 16:00:00,2026-02-01 05:36:00,13.6,Endpoint Support,False
+INC-00022,MIT-0386,Mission Northstar,Regional Security,Laptop,Radio battery,High,Resolved,2026-01-30 18:00:00,2026-01-31 06:36:00,12.6,Security Operations,False
+INC-00023,MIT-0031,Mission Harbor,Facilities,Laptop,Hardware failure,Low,Resolved,2026-04-26 14:00:00,2026-04-28 19:54:00,53.9,Network Operations,False
+INC-00024,MIT-0373,Mission Summit,Consular,Laptop,Hardware failure,Medium,Resolved,2026-05-30 08:00:00,2026-05-31 18:12:00,34.2,Endpoint Support,False
+INC-00025,MIT-0053,Mission Summit,Medical,Laptop,Hardware failure,Medium,Resolved,2026-02-18 06:00:00,2026-02-19 18:18:00,36.3,Network Operations,False
+INC-00026,MIT-0287,Mission Summit,Medical,Laptop,Authentication,Low,Resolved,2026-03-04 00:00:00,2026-03-05 17:18:00,41.3,Endpoint Support,False
+INC-00027,MIT-0231,Mission Harbor,Consular,Network Device,Network latency,High,Resolved,2026-05-20 14:00:00,2026-05-21 02:54:00,12.9,Service Desk,False
+INC-00028,MIT-0221,Mission Harbor,Political-Economic,Mobile Phone,Authentication,Low,Resolved,2026-03-13 13:00:00,2026-03-15 00:18:00,35.3,Endpoint Support,False
+INC-00029,MIT-0421,Mission Summit,Management,Laptop,Authentication,Low,Resolved,2026-05-29 16:00:00,2026-05-31 14:54:00,46.9,Endpoint Support,False
+INC-00030,MIT-0404,Mission Harbor,Regional Security,Mobile Phone,VPN access,Medium,Resolved,2026-01-26 23:00:00,2026-01-28 05:48:00,30.8,Security Operations,True
+INC-00031,MIT-0363,Mission Meridian,Political-Economic,Laptop,Hardware failure,Medium,Resolved,2026-06-17 16:00:00,2026-06-19 00:48:00,32.8,Security Operations,False
+INC-00032,MIT-0016,Mission Meridian,Medical,Laptop,Hardware failure,Critical,Resolved,2026-01-18 15:00:00,2026-01-19 01:12:00,10.2,Security Operations,False
+INC-00033,MIT-0100,Mission Harbor,Management,Mobile Phone,Printer outage,Low,Resolved,2026-06-01 19:00:00,2026-06-03 18:30:00,47.5,Endpoint Support,False
+INC-00034,MIT-0026,Mission Meridian,Facilities,Laptop,Malware alert,Medium,Resolved,2026-05-17 21:00:00,2026-05-19 08:24:00,35.4,Service Desk,False
+INC-00035,MIT-0346,Mission Harbor,Public Diplomacy,Laptop,Printer outage,Low,Resolved,2026-01-25 03:00:00,2026-01-26 18:54:00,39.9,Endpoint Support,True
+INC-00036,MIT-0298,Mission Atlas,Medical,Laptop,Hardware failure,Low,Resolved,2026-02-09 05:00:00,2026-02-11 03:54:00,46.9,Endpoint Support,False
+INC-00037,MIT-0458,Mission Atlas,Medical,Mobile Phone,VPN access,Medium,Resolved,2026-03-17 01:00:00,2026-03-18 01:42:00,24.7,Network Operations,False
+INC-00038,MIT-0341,Mission Summit,Political-Economic,Laptop,Hardware failure,Medium,Resolved,2025-12-28 03:00:00,2025-12-29 05:42:00,26.7,Network Operations,False
+INC-00039,MIT-0414,Mission Summit,Consular,Laptop,Radio battery,High,Resolved,2026-05-27 20:00:00,2026-05-28 12:18:00,16.3,Security Operations,False
+INC-00040,MIT-0373,Mission Summit,Consular,Laptop,Radio battery,High,Resolved,2026-02-03 04:00:00,2026-02-03 18:36:00,14.6,Network Operations,False
+INC-00041,MIT-0444,Mission Harbor,Public Diplomacy,Network Device,Malware alert,Low,Resolved,2026-01-31 19:00:00,2026-02-02 19:12:00,48.2,Security Operations,False
+INC-00042,MIT-0383,Mission Summit,Medical,Mobile Phone,Radio battery,High,In Progress,2026-06-07 20:00:00,,,Security Operations,False
+INC-00043,MIT-0419,Mission Harbor,Consular,Laptop,Authentication,Critical,Resolved,2026-05-18 14:00:00,2026-05-18 16:00:00,2.0,Security Operations,False
+INC-00044,MIT-0292,Mission Atlas,Medical,Laptop,Authentication,High,Resolved,2026-02-21 03:00:00,2026-02-21 11:42:00,8.7,Network Operations,False
+INC-00045,MIT-0145,Mission Summit,Medical,Radio,Malware alert,High,In Progress,2026-04-08 22:00:00,,,Endpoint Support,False
+INC-00046,MIT-0043,Mission Summit,Political-Economic,Laptop,VPN access,High,Resolved,2026-02-11 06:00:00,2026-02-11 11:48:00,5.8,Endpoint Support,True
+INC-00047,MIT-0036,Mission Meridian,Management,Laptop,VPN access,Medium,Resolved,2026-01-16 08:00:00,2026-01-17 21:30:00,37.5,Service Desk,False
+INC-00048,MIT-0378,Mission Meridian,Medical,Laptop,Hardware failure,Medium,Resolved,2026-04-09 11:00:00,2026-04-10 15:42:00,28.7,Service Desk,False
+INC-00049,MIT-0089,Mission Northstar,Regional Security,Network Device,Radio battery,Medium,Resolved,2026-05-27 12:00:00,2026-05-27 23:18:00,11.3,Network Operations,False
+INC-00050,MIT-0070,Mission Summit,Political-Economic,Laptop,Network latency,Low,Awaiting User,2026-06-05 21:00:00,,,Service Desk,False
+INC-00051,MIT-0343,Mission Meridian,Medical,Laptop,Radio battery,Medium,Resolved,2026-05-24 22:00:00,2026-05-25 22:54:00,24.9,Endpoint Support,False
+INC-00052,MIT-0377,Mission Harbor,Facilities,Laptop,Network latency,Medium,Open,2026-03-08 18:00:00,,,Service Desk,False
+INC-00053,MIT-0271,Mission Atlas,Medical,Laptop,Hardware failure,Low,Resolved,2026-04-18 10:00:00,2026-04-19 17:18:00,31.3,Endpoint Support,False
+INC-00054,MIT-0160,Mission Meridian,Political-Economic,Mobile Phone,Mobile device management,Medium,Resolved,2026-06-16 17:00:00,2026-06-18 03:12:00,34.2,Endpoint Support,False
+INC-00055,MIT-0465,Mission Atlas,Medical,Printer,Radio battery,Medium,Resolved,2026-04-15 03:00:00,2026-04-16 06:54:00,27.9,Service Desk,False
+INC-00056,MIT-0259,Mission Northstar,Consular,Laptop,Hardware failure,Low,Resolved,2026-01-08 03:00:00,2026-01-09 21:30:00,42.5,Service Desk,False
+INC-00057,MIT-0293,Mission Summit,Management,Network Device,VPN access,Medium,Awaiting User,2026-06-23 09:00:00,,,Service Desk,False
+INC-00058,MIT-0020,Mission Meridian,Facilities,Radio,Mobile device management,Critical,Resolved,2026-03-14 01:00:00,2026-03-14 13:54:00,12.9,Network Operations,False
+INC-00059,MIT-0164,Mission Harbor,Regional Security,Laptop,Malware alert,Medium,Resolved,2026-02-13 03:00:00,2026-02-13 15:54:00,12.9,Network Operations,False
+INC-00060,MIT-0229,Mission Atlas,Management,Laptop,Mobile device management,Critical,Resolved,2026-04-22 15:00:00,2026-04-22 15:30:00,0.5,Security Operations,False
+INC-00061,MIT-0388,Mission Harbor,Political-Economic,Laptop,Hardware failure,Low,Resolved,2026-02-16 00:00:00,2026-02-18 03:36:00,51.6,Endpoint Support,False
+INC-00062,MIT-0029,Mission Meridian,Political-Economic,Radio,Printer outage,Medium,Resolved,2026-01-13 13:00:00,2026-01-15 05:42:00,40.7,Endpoint Support,True
+INC-00063,MIT-0366,Mission Harbor,Political-Economic,Laptop,Mobile device management,Medium,Resolved,2026-04-16 21:00:00,2026-04-18 17:12:00,44.2,Security Operations,False
+INC-00064,MIT-0439,Mission Summit,Public Diplomacy,Radio,Network latency,Medium,Resolved,2026-05-12 02:00:00,2026-05-13 13:42:00,35.7,Network Operations,False
+INC-00065,MIT-0406,Mission Atlas,Regional Security,Radio,Authentication,Medium,In Progress,2026-01-21 18:00:00,,,Network Operations,False
+INC-00066,MIT-0386,Mission Northstar,Regional Security,Laptop,Network latency,Medium,Resolved,2026-03-27 08:00:00,2026-03-28 07:36:00,23.6,Service Desk,True
+INC-00067,MIT-0024,Mission Harbor,Medical,Laptop,Malware alert,Low,Resolved,2026-03-20 16:00:00,2026-03-22 18:00:00,50.0,Endpoint Support,False
+INC-00068,MIT-0333,Mission Summit,Political-Economic,Mobile Phone,Network latency,Low,Resolved,2026-06-23 13:00:00,2026-06-25 04:36:00,39.6,Service Desk,True
+INC-00069,MIT-0317,Mission Harbor,Regional Security,Laptop,Mobile device management,Medium,Resolved,2026-06-02 14:00:00,2026-06-03 16:18:00,26.3,Network Operations,False
+INC-00070,MIT-0186,Mission Atlas,Consular,Laptop,Printer outage,Medium,Awaiting User,2026-02-05 03:00:00,,,Endpoint Support,False
+INC-00071,MIT-0237,Mission Harbor,Regional Security,Printer,VPN access,Medium,Resolved,2026-01-05 02:00:00,2026-01-06 12:48:00,34.8,Endpoint Support,True
+INC-00072,MIT-0090,Mission Meridian,Consular,Radio,Malware alert,Medium,In Progress,2026-03-08 21:00:00,,,Service Desk,False
+INC-00073,MIT-0202,Mission Summit,Political-Economic,Laptop,Network latency,High,Resolved,2026-06-22 03:00:00,2026-06-23 02:18:00,23.3,Service Desk,True
+INC-00074,MIT-0134,Mission Harbor,Political-Economic,Radio,Malware alert,Medium,Resolved,2026-06-26 14:00:00,2026-06-27 17:42:00,27.7,Service Desk,False
+INC-00075,MIT-0184,Mission Harbor,Political-Economic,Laptop,Radio battery,Low,In Progress,2026-05-30 23:00:00,,,Security Operations,False
+INC-00076,MIT-0493,Mission Meridian,Consular,Laptop,Radio battery,Medium,Resolved,2026-02-15 01:00:00,2026-02-16 16:24:00,39.4,Service Desk,False
+INC-00077,MIT-0227,Mission Summit,Management,Laptop,Mobile device management,High,Awaiting User,2026-01-01 14:00:00,,,Endpoint Support,False
+INC-00078,MIT-0486,Mission Meridian,Political-Economic,Mobile Phone,Radio battery,Low,Resolved,2026-04-26 18:00:00,2026-04-28 11:54:00,41.9,Endpoint Support,False
+INC-00079,MIT-0349,Mission Summit,Public Diplomacy,Laptop,Network latency,Low,Resolved,2026-06-24 09:00:00,2026-06-26 02:48:00,41.8,Security Operations,False
+INC-00080,MIT-0308,Mission Meridian,Regional Security,Radio,Printer outage,Medium,In Progress,2026-01-17 15:00:00,,,Network Operations,True
+INC-00081,MIT-0290,Mission Atlas,Facilities,Laptop,VPN access,Medium,Resolved,2026-05-09 10:00:00,2026-05-10 06:18:00,20.3,Service Desk,False
+INC-00082,MIT-0187,Mission Northstar,Political-Economic,Laptop,VPN access,Medium,Resolved,2026-04-20 19:00:00,2026-04-22 05:18:00,34.3,Network Operations,False
+INC-00083,MIT-0038,Mission Harbor,Medical,Network Device,Authentication,High,Resolved,2026-03-23 08:00:00,2026-03-24 01:54:00,17.9,Security Operations,False
+INC-00084,MIT-0409,Mission Summit,Consular,Mobile Phone,Radio battery,Low,Open,2026-02-17 10:00:00,,,Endpoint Support,False
+INC-00085,MIT-0406,Mission Atlas,Regional Security,Radio,Authentication,Critical,Resolved,2026-02-13 12:00:00,2026-02-13 20:54:00,8.9,Network Operations,False
+INC-00086,MIT-0461,Mission Meridian,Regional Security,Network Device,Printer outage,Low,Resolved,2026-03-17 00:00:00,2026-03-18 19:30:00,43.5,Network Operations,True
+INC-00087,MIT-0071,Mission Harbor,Regional Security,Printer,Hardware failure,Low,Awaiting User,2026-05-13 20:00:00,,,Endpoint Support,False
+INC-00088,MIT-0438,Mission Northstar,Medical,Laptop,Network latency,Medium,Resolved,2026-05-09 20:00:00,2026-05-10 12:54:00,16.9,Endpoint Support,False
+INC-00089,MIT-0118,Mission Meridian,Medical,Printer,Authentication,Low,Resolved,2026-05-02 09:00:00,2026-05-04 01:18:00,40.3,Endpoint Support,False
+INC-00090,MIT-0392,Mission Harbor,Public Diplomacy,Laptop,Printer outage,Medium,Resolved,2026-05-07 05:00:00,2026-05-08 13:06:00,32.1,Network Operations,False
+INC-00091,MIT-0153,Mission Harbor,Consular,Printer,Mobile device management,Medium,Resolved,2026-06-24 04:00:00,2026-06-25 22:06:00,42.1,Network Operations,False
+INC-00092,MIT-0155,Mission Atlas,Facilities,Mobile Phone,Printer outage,Medium,Open,2026-04-22 02:00:00,,,Endpoint Support,True
+INC-00093,MIT-0109,Mission Northstar,Consular,Printer,Radio battery,Medium,Resolved,2026-05-27 11:00:00,2026-05-28 05:48:00,18.8,Network Operations,False
+INC-00094,MIT-0126,Mission Atlas,Consular,Mobile Phone,VPN access,High,Resolved,2026-04-16 03:00:00,2026-04-16 13:12:00,10.2,Network Operations,True
+INC-00095,MIT-0007,Mission Harbor,Political-Economic,Laptop,Authentication,Medium,Resolved,2026-02-21 20:00:00,2026-02-22 20:36:00,24.6,Security Operations,False
+INC-00096,MIT-0380,Mission Summit,Management,Laptop,Mobile device management,Medium,Resolved,2026-05-15 12:00:00,2026-05-16 21:30:00,33.5,Endpoint Support,False
+INC-00097,MIT-0266,Mission Summit,Regional Security,Printer,Authentication,High,Resolved,2026-05-28 04:00:00,2026-05-29 16:36:00,36.6,Endpoint Support,False
+INC-00098,MIT-0253,Mission Summit,Consular,Laptop,Authentication,Medium,Resolved,2026-05-28 13:00:00,2026-05-29 11:42:00,22.7,Endpoint Support,False
+INC-00099,MIT-0184,Mission Harbor,Political-Economic,Laptop,Printer outage,Medium,Open,2026-01-31 18:00:00,,,Endpoint Support,True
+INC-00100,MIT-0187,Mission Northstar,Political-Economic,Laptop,Printer outage,Medium,In Progress,2026-01-10 02:00:00,,,Network Operations,True
+INC-00101,MIT-0052,Mission Harbor,Facilities,Laptop,Hardware failure,Medium,Resolved,2026-02-24 06:00:00,2026-02-25 05:18:00,23.3,Service Desk,False
+INC-00102,MIT-0295,Mission Harbor,Political-Economic,Mobile Phone,Malware alert,High,Resolved,2026-06-24 23:00:00,2026-06-25 01:24:00,2.4,Security Operations,False
+INC-00103,MIT-0446,Mission Meridian,Facilities,Printer,Radio battery,High,Open,2026-06-20 07:00:00,,,Network Operations,False
+INC-00104,MIT-0093,Mission Summit,Consular,Mobile Phone,Radio battery,High,Resolved,2026-04-09 18:00:00,2026-04-10 13:42:00,19.7,Service Desk,False
+INC-00105,MIT-0216,Mission Northstar,Management,Laptop,Mobile device management,Low,Resolved,2026-02-24 18:00:00,2026-02-26 06:30:00,36.5,Endpoint Support,False
+INC-00106,MIT-0093,Mission Summit,Consular,Mobile Phone,VPN access,Low,Awaiting User,2026-01-23 11:00:00,,,Network Operations,False
+INC-00107,MIT-0322,Mission Harbor,Management,Printer,Malware alert,Medium,Resolved,2026-06-18 16:00:00,2026-06-19 23:54:00,31.9,Network Operations,False
+INC-00108,MIT-0496,Mission Harbor,Regional Security,Radio,Malware alert,High,Resolved,2026-01-01 11:00:00,2026-01-02 06:00:00,19.0,Service Desk,False
+INC-00109,MIT-0188,Mission Meridian,Regional Security,Laptop,Network latency,Medium,Awaiting User,2025-12-31 00:00:00,,,Security Operations,True
+INC-00110,MIT-0039,Mission Meridian,Medical,Laptop,Printer outage,Medium,Resolved,2026-02-05 03:00:00,2026-02-06 07:42:00,28.7,Endpoint Support,True
+INC-00111,MIT-0034,Mission Meridian,Political-Economic,Laptop,Network latency,Medium,Resolved,2026-03-27 04:00:00,2026-03-28 12:36:00,32.6,Service Desk,False
+INC-00112,MIT-0019,Mission Harbor,Political-Economic,Printer,Radio battery,Medium,Resolved,2026-06-10 19:00:00,2026-06-11 17:42:00,22.7,Network Operations,False
+INC-00113,MIT-0125,Mission Summit,Consular,Network Device,Authentication,Low,Resolved,2026-05-31 02:00:00,2026-06-02 04:36:00,50.6,Network Operations,False
+INC-00114,MIT-0488,Mission Summit,Management,Network Device,Radio battery,Medium,Resolved,2026-05-05 23:00:00,2026-05-07 18:12:00,43.2,Service Desk,False
+INC-00115,MIT-0213,Mission Northstar,Political-Economic,Laptop,VPN access,High,Resolved,2026-05-04 03:00:00,2026-05-04 19:24:00,16.4,Network Operations,True
+INC-00116,MIT-0372,Mission Summit,Medical,Radio,Authentication,High,Resolved,2026-05-10 07:00:00,2026-05-11 13:48:00,30.8,Service Desk,False
+INC-00117,MIT-0234,Mission Northstar,Regional Security,Laptop,VPN access,Medium,Resolved,2026-05-15 23:00:00,2026-05-17 00:00:00,25.0,Security Operations,True
+INC-00118,MIT-0350,Mission Northstar,Medical,Radio,Hardware failure,Medium,Resolved,2026-06-02 23:00:00,2026-06-04 05:24:00,30.4,Network Operations,False
+INC-00119,MIT-0278,Mission Northstar,Public Diplomacy,Network Device,Malware alert,Medium,Resolved,2026-05-06 03:00:00,2026-05-07 06:18:00,27.3,Service Desk,False
+INC-00120,MIT-0257,Mission Northstar,Political-Economic,Laptop,Network latency,Critical,Resolved,2026-02-02 16:00:00,2026-02-02 21:06:00,5.1,Security Operations,False
+INC-00121,MIT-0388,Mission Harbor,Political-Economic,Laptop,Authentication,Low,Resolved,2026-01-16 08:00:00,2026-01-18 10:42:00,50.7,Network Operations,False
+INC-00122,MIT-0026,Mission Meridian,Facilities,Laptop,Printer outage,Medium,Resolved,2026-02-24 20:00:00,2026-02-25 20:24:00,24.4,Security Operations,True
+INC-00123,MIT-0473,Mission Atlas,Management,Laptop,VPN access,Critical,Resolved,2026-05-24 20:00:00,2026-05-25 01:54:00,5.9,Endpoint Support,True
+INC-00124,MIT-0171,Mission Harbor,Medical,Laptop,Malware alert,Low,Awaiting User,2026-01-13 01:00:00,,,Security Operations,False
+INC-00125,MIT-0144,Mission Harbor,Political-Economic,Radio,Printer outage,Medium,Resolved,2026-04-26 14:00:00,2026-04-28 05:00:00,39.0,Network Operations,False
+INC-00126,MIT-0188,Mission Meridian,Regional Security,Laptop,Mobile device management,Low,Resolved,2026-01-28 19:00:00,2026-01-30 09:48:00,38.8,Endpoint Support,False
+INC-00127,MIT-0488,Mission Summit,Management,Network Device,Network latency,Critical,Resolved,2026-02-22 12:00:00,2026-02-23 01:00:00,13.0,Service Desk,True
+INC-00128,MIT-0227,Mission Summit,Management,Laptop,Network latency,High,Resolved,2026-05-19 15:00:00,2026-05-19 21:48:00,6.8,Network Operations,False
+INC-00129,MIT-0413,Mission Northstar,Political-Economic,Network Device,Hardware failure,Low,In Progress,2026-04-29 03:00:00,,,Endpoint Support,False
+INC-00130,MIT-0304,Mission Meridian,Management,Laptop,Hardware failure,Medium,In Progress,2026-01-30 23:00:00,,,Security Operations,False
+INC-00131,MIT-0375,Mission Summit,Medical,Mobile Phone,Printer outage,Medium,Awaiting User,2026-05-17 16:00:00,,,Service Desk,False
+INC-00132,MIT-0089,Mission Northstar,Regional Security,Network Device,Mobile device management,Medium,Awaiting User,2026-01-12 23:00:00,,,Security Operations,False
+INC-00133,MIT-0492,Mission Summit,Public Diplomacy,Laptop,Network latency,Low,Resolved,2026-04-05 20:00:00,2026-04-07 01:48:00,29.8,Endpoint Support,True
+INC-00134,MIT-0339,Mission Harbor,Medical,Laptop,VPN access,Medium,Resolved,2026-01-10 14:00:00,2026-01-11 13:24:00,23.4,Service Desk,True
+INC-00135,MIT-0313,Mission Northstar,Management,Network Device,Hardware failure,Medium,Resolved,2026-04-30 01:00:00,2026-05-01 15:18:00,38.3,Network Operations,False
+INC-00136,MIT-0272,Mission Summit,Management,Network Device,Radio battery,High,Open,2026-05-21 20:00:00,,,Security Operations,False
+INC-00137,MIT-0438,Mission Northstar,Medical,Laptop,Authentication,Medium,In Progress,2026-02-17 08:00:00,,,Security Operations,False
+INC-00138,MIT-0046,Mission Harbor,Facilities,Laptop,Radio battery,Medium,Resolved,2026-01-26 13:00:00,2026-01-28 00:30:00,35.5,Network Operations,False
+INC-00139,MIT-0319,Mission Harbor,Management,Radio,VPN access,Low,Resolved,2026-05-26 19:00:00,2026-05-28 10:54:00,39.9,Security Operations,True
+INC-00140,MIT-0285,Mission Summit,Political-Economic,Laptop,Radio battery,High,Awaiting User,2026-04-04 00:00:00,,,Network Operations,False
+INC-00141,MIT-0017,Mission Northstar,Consular,Laptop,Printer outage,Medium,Resolved,2026-04-17 19:00:00,2026-04-18 16:24:00,21.4,Security Operations,True
+INC-00142,MIT-0014,Mission Harbor,Medical,Printer,Mobile device management,Medium,Resolved,2026-03-12 01:00:00,2026-03-12 20:12:00,19.2,Endpoint Support,False
+INC-00143,MIT-0442,Mission Harbor,Consular,Mobile Phone,Hardware failure,Medium,Resolved,2026-05-19 14:00:00,2026-05-20 17:00:00,27.0,Network Operations,False
+INC-00144,MIT-0232,Mission Harbor,Medical,Mobile Phone,Radio battery,High,Resolved,2026-03-18 23:00:00,2026-03-19 13:24:00,14.4,Service Desk,False
+INC-00145,MIT-0452,Mission Meridian,Public Diplomacy,Laptop,Printer outage,Medium,Resolved,2026-02-28 16:00:00,2026-03-01 03:42:00,11.7,Network Operations,False
+INC-00146,MIT-0229,Mission Atlas,Management,Laptop,Authentication,Low,Resolved,2026-06-17 00:00:00,2026-06-19 16:06:00,64.1,Security Operations,False
+INC-00147,MIT-0336,Mission Summit,Consular,Laptop,Mobile device management,Medium,Resolved,2026-02-23 16:00:00,2026-02-24 16:06:00,24.1,Service Desk,False
+INC-00148,MIT-0195,Mission Harbor,Consular,Mobile Phone,Malware alert,Low,Awaiting User,2026-06-25 17:00:00,,,Endpoint Support,False
+INC-00149,MIT-0155,Mission Atlas,Facilities,Mobile Phone,Malware alert,Medium,Resolved,2026-01-27 20:00:00,2026-01-29 00:00:00,28.0,Security Operations,False
+INC-00150,MIT-0486,Mission Meridian,Political-Economic,Mobile Phone,Hardware failure,Low,Resolved,2026-02-24 08:00:00,2026-02-26 05:12:00,45.2,Service Desk,False
+INC-00151,MIT-0281,Mission Summit,Political-Economic,Laptop,Mobile device management,Medium,Resolved,2026-01-31 00:00:00,2026-02-02 03:24:00,51.4,Network Operations,False
+INC-00152,MIT-0043,Mission Summit,Political-Economic,Laptop,Radio battery,High,Resolved,2026-01-06 12:00:00,2026-01-07 18:36:00,30.6,Network Operations,False
+INC-00153,MIT-0286,Mission Northstar,Regional Security,Printer,VPN access,Critical,Resolved,2026-03-06 14:00:00,2026-03-06 22:30:00,8.5,Security Operations,False
+INC-00154,MIT-0202,Mission Summit,Political-Economic,Laptop,Authentication,Low,Resolved,2026-05-26 11:00:00,2026-05-28 03:48:00,40.8,Security Operations,False
+INC-00155,MIT-0027,Mission Harbor,Medical,Radio,Hardware failure,Medium,Resolved,2026-04-08 05:00:00,2026-04-09 03:36:00,22.6,Endpoint Support,False
+INC-00156,MIT-0207,Mission Meridian,Medical,Laptop,Radio battery,Medium,Resolved,2026-01-10 14:00:00,2026-01-11 21:42:00,31.7,Network Operations,False
+INC-00157,MIT-0149,Mission Meridian,Public Diplomacy,Laptop,Network latency,Medium,Resolved,2026-05-17 21:00:00,2026-05-18 23:12:00,26.2,Network Operations,False
+INC-00158,MIT-0309,Mission Atlas,Political-Economic,Laptop,Malware alert,Medium,In Progress,2026-05-11 01:00:00,,,Endpoint Support,False
+INC-00159,MIT-0464,Mission Summit,Regional Security,Printer,Malware alert,Medium,Resolved,2026-02-16 17:00:00,2026-02-17 08:06:00,15.1,Network Operations,False
+INC-00160,MIT-0316,Mission Atlas,Public Diplomacy,Radio,Printer outage,Medium,Resolved,2026-01-27 04:00:00,2026-01-27 18:18:00,14.3,Security Operations,True
+INC-00161,MIT-0207,Mission Meridian,Medical,Laptop,Radio battery,Low,Resolved,2026-06-13 21:00:00,2026-06-15 01:48:00,28.8,Network Operations,False
+INC-00162,MIT-0319,Mission Harbor,Management,Radio,Network latency,Low,Awaiting User,2026-05-17 15:00:00,,,Security Operations,True
+INC-00163,MIT-0379,Mission Meridian,Political-Economic,Mobile Phone,Hardware failure,Medium,Resolved,2026-03-10 05:00:00,2026-03-11 04:42:00,23.7,Security Operations,False
+INC-00164,MIT-0305,Mission Summit,Public Diplomacy,Mobile Phone,Network latency,Medium,Resolved,2026-06-17 17:00:00,2026-06-18 21:30:00,28.5,Endpoint Support,True
+INC-00165,MIT-0413,Mission Northstar,Political-Economic,Network Device,Hardware failure,Medium,Resolved,2026-05-13 12:00:00,2026-05-15 08:24:00,44.4,Service Desk,False
+INC-00166,MIT-0399,Mission Atlas,Consular,Radio,Radio battery,High,Resolved,2026-01-31 16:00:00,2026-02-02 03:00:00,35.0,Service Desk,False
+INC-00167,MIT-0406,Mission Atlas,Regional Security,Radio,Radio battery,Medium,Resolved,2026-05-24 06:00:00,2026-05-25 01:00:00,19.0,Endpoint Support,False
+INC-00168,MIT-0199,Mission Northstar,Political-Economic,Mobile Phone,Authentication,Medium,Resolved,2025-12-31 19:00:00,2026-01-02 06:18:00,35.3,Service Desk,False
+INC-00169,MIT-0143,Mission Harbor,Regional Security,Laptop,Radio battery,Medium,In Progress,2026-01-17 17:00:00,,,Network Operations,False
+INC-00170,MIT-0473,Mission Atlas,Management,Laptop,Mobile device management,Medium,Resolved,2026-01-24 09:00:00,2026-01-25 07:30:00,22.5,Security Operations,False
+INC-00171,MIT-0206,Mission Summit,Regional Security,Printer,Authentication,Low,Resolved,2026-01-22 15:00:00,2026-01-24 05:54:00,38.9,Network Operations,False
+INC-00172,MIT-0094,Mission Summit,Public Diplomacy,Mobile Phone,VPN access,Medium,Resolved,2026-03-28 06:00:00,2026-03-29 19:12:00,37.2,Network Operations,True
+INC-00173,MIT-0038,Mission Harbor,Medical,Network Device,Malware alert,Medium,Open,2026-01-20 10:00:00,,,Network Operations,False
+INC-00174,MIT-0072,Mission Meridian,Medical,Network Device,Network latency,Medium,Open,2026-04-01 16:00:00,,,Service Desk,False
+INC-00175,MIT-0175,Mission Atlas,Management,Network Device,VPN access,Medium,Resolved,2026-02-14 06:00:00,2026-02-15 16:12:00,34.2,Network Operations,True
+INC-00176,MIT-0197,Mission Harbor,Management,Laptop,Malware alert,Medium,Resolved,2026-01-02 18:00:00,2026-01-03 18:36:00,24.6,Network Operations,False
+INC-00177,MIT-0247,Mission Meridian,Management,Mobile Phone,Network latency,Low,Resolved,2026-01-14 21:00:00,2026-01-16 07:54:00,34.9,Security Operations,True
+INC-00178,MIT-0066,Mission Meridian,Facilities,Radio,Printer outage,Medium,Resolved,2026-06-15 02:00:00,2026-06-16 14:36:00,36.6,Endpoint Support,True
+INC-00179,MIT-0467,Mission Atlas,Consular,Network Device,Mobile device management,Critical,Resolved,2026-05-26 07:00:00,2026-05-26 16:48:00,9.8,Service Desk,False
+INC-00180,MIT-0390,Mission Atlas,Consular,Mobile Phone,Mobile device management,Medium,Resolved,2026-06-13 17:00:00,2026-06-14 11:00:00,18.0,Service Desk,False
+INC-00181,MIT-0295,Mission Harbor,Political-Economic,Mobile Phone,Authentication,Low,Resolved,2026-02-12 21:00:00,2026-02-14 08:36:00,35.6,Endpoint Support,False
+INC-00182,MIT-0464,Mission Summit,Regional Security,Printer,Hardware failure,High,Resolved,2026-04-07 16:00:00,2026-04-08 06:36:00,14.6,Network Operations,False
+INC-00183,MIT-0344,Mission Summit,Facilities,Printer,Printer outage,Medium,Resolved,2026-06-03 17:00:00,2026-06-04 13:36:00,20.6,Endpoint Support,True
+INC-00184,MIT-0015,Mission Summit,Consular,Mobile Phone,VPN access,Low,Resolved,2026-03-30 02:00:00,2026-03-31 13:36:00,35.6,Endpoint Support,True
+INC-00185,MIT-0177,Mission Northstar,Management,Laptop,Mobile device management,Medium,Resolved,2026-06-23 07:00:00,2026-06-24 17:30:00,34.5,Network Operations,False
+INC-00186,MIT-0128,Mission Atlas,Consular,Network Device,Malware alert,Medium,Resolved,2026-06-22 07:00:00,2026-06-23 20:42:00,37.7,Network Operations,False
+INC-00187,MIT-0316,Mission Atlas,Public Diplomacy,Radio,Malware alert,Medium,Resolved,2026-04-19 21:00:00,2026-04-20 11:54:00,14.9,Endpoint Support,False
+INC-00188,MIT-0101,Mission Summit,Regional Security,Printer,Mobile device management,Low,Resolved,2026-05-02 22:00:00,2026-05-05 06:00:00,56.0,Network Operations,False
+INC-00189,MIT-0132,Mission Harbor,Medical,Laptop,Authentication,Low,Resolved,2026-03-03 02:00:00,2026-03-04 13:48:00,35.8,Security Operations,False
+INC-00190,MIT-0490,Mission Harbor,Facilities,Laptop,Radio battery,Medium,In Progress,2026-03-09 03:00:00,,,Endpoint Support,False
+INC-00191,MIT-0417,Mission Meridian,Regional Security,Laptop,Radio battery,High,Resolved,2026-02-24 22:00:00,2026-02-25 18:48:00,20.8,Service Desk,False
+INC-00192,MIT-0361,Mission Northstar,Management,Laptop,Mobile device management,High,Resolved,2026-04-05 21:00:00,2026-04-06 06:36:00,9.6,Security Operations,False
+INC-00193,MIT-0125,Mission Summit,Consular,Network Device,Printer outage,Medium,Resolved,2026-03-24 19:00:00,2026-03-25 23:00:00,28.0,Network Operations,True
+INC-00194,MIT-0154,Mission Summit,Regional Security,Laptop,Mobile device management,High,Resolved,2026-01-08 08:00:00,2026-01-09 16:48:00,32.8,Network Operations,False
+INC-00195,MIT-0319,Mission Harbor,Management,Radio,Network latency,Low,Resolved,2026-01-20 16:00:00,2026-01-22 14:54:00,46.9,Endpoint Support,False
+INC-00196,MIT-0388,Mission Harbor,Political-Economic,Laptop,Network latency,Medium,Resolved,2026-04-03 19:00:00,2026-04-05 09:36:00,38.6,Endpoint Support,True
+INC-00197,MIT-0172,Mission Atlas,Consular,Laptop,Network latency,High,In Progress,2026-04-06 07:00:00,,,Security Operations,False
+INC-00198,MIT-0178,Mission Atlas,Facilities,Network Device,Printer outage,Low,Resolved,2026-01-26 08:00:00,2026-01-28 00:06:00,40.1,Service Desk,True
+INC-00199,MIT-0294,Mission Summit,Facilities,Network Device,VPN access,Medium,Resolved,2026-05-22 19:00:00,2026-05-23 18:18:00,23.3,Network Operations,False
+INC-00200,MIT-0119,Mission Atlas,Medical,Laptop,Network latency,Medium,Awaiting User,2026-06-25 09:00:00,,,Endpoint Support,False
+INC-00201,MIT-0286,Mission Northstar,Regional Security,Printer,Malware alert,Medium,Awaiting User,2026-03-15 20:00:00,,,Security Operations,False
+INC-00202,MIT-0045,Mission Harbor,Regional Security,Laptop,Authentication,Low,Resolved,2026-04-17 15:00:00,2026-04-19 22:00:00,55.0,Endpoint Support,False
+INC-00203,MIT-0299,Mission Harbor,Public Diplomacy,Laptop,VPN access,Medium,Resolved,2026-03-05 19:00:00,2026-03-07 10:00:00,39.0,Endpoint Support,False
+INC-00204,MIT-0240,Mission Harbor,Management,Laptop,Printer outage,Medium,Resolved,2026-06-05 19:00:00,2026-06-06 23:06:00,28.1,Network Operations,True
+INC-00205,MIT-0261,Mission Meridian,Political-Economic,Laptop,Authentication,Medium,Resolved,2026-03-02 05:00:00,2026-03-03 09:36:00,28.6,Endpoint Support,False
+INC-00206,MIT-0059,Mission Northstar,Management,Network Device,VPN access,Low,Resolved,2026-04-01 22:00:00,2026-04-03 13:42:00,39.7,Security Operations,True
+INC-00207,MIT-0104,Mission Atlas,Regional Security,Laptop,Radio battery,Medium,Awaiting User,2026-02-10 03:00:00,,,Service Desk,False
+INC-00208,MIT-0199,Mission Northstar,Political-Economic,Mobile Phone,VPN access,Medium,Resolved,2026-01-19 15:00:00,2026-01-20 22:54:00,31.9,Security Operations,False
+INC-00209,MIT-0388,Mission Harbor,Political-Economic,Laptop,Network latency,Medium,Resolved,2026-01-12 15:00:00,2026-01-13 19:00:00,28.0,Endpoint Support,False
+INC-00210,MIT-0219,Mission Meridian,Medical,Mobile Phone,Malware alert,Critical,Resolved,2026-05-29 05:00:00,2026-05-29 19:30:00,14.5,Network Operations,False

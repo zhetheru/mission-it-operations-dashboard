@@ -1,0 +1,501 @@
+asset_id,site,section,device_type,manufacturer,model,serial_number,assigned_to,status,purchase_date,warranty_end,last_check_in,replacement_risk,inventory_compliant
+MIT-0001,Mission Summit,Consular,Mobile Phone,Samsung,Samsung-551,SN87079515,User 201,Active,2025-10-23,2029-10-22,2026-06-18,Low,True
+MIT-0002,Mission Meridian,Facilities,Network Device,Cisco,Cisco-365,SN43199023,User 101,Active,2022-06-20,2025-06-19,2026-05-18,High,False
+MIT-0003,Mission Harbor,Management,Laptop,HP,HP-102,SN82433652,User 043,Active,2022-03-25,2024-03-24,2026-06-26,High,True
+MIT-0004,Mission Summit,Medical,Laptop,Lenovo,Lenovo-648,SN23741033,User 313,Active,2024-02-14,2027-02-13,2026-06-14,Low,True
+MIT-0005,Mission Atlas,Management,Mobile Phone,Samsung,Samsung-424,SN10007248,User 083,Repair,2023-02-18,2027-02-17,2026-05-28,Low,True
+MIT-0006,Mission Meridian,Political-Economic,Radio,Harris,Harris-490,SN29607325,User 226,Missing,2025-08-05,2028-08-04,2026-05-06,High,False
+MIT-0007,Mission Harbor,Political-Economic,Laptop,HP,HP-256,SN73916337,User 165,Active,2025-06-24,2029-06-23,2026-05-21,Low,False
+MIT-0008,Mission Summit,Consular,Radio,Harris,Harris-706,SN10968202,User 116,Missing,2022-04-10,2026-04-09,2026-05-03,High,False
+MIT-0009,Mission Summit,Management,Laptop,HP,HP-416,SN11151439,User 373,Missing,2023-07-03,2025-07-02,2026-03-08,High,False
+MIT-0010,Mission Northstar,Management,Laptop,Dell,Dell-177,SN30077508,User 169,Active,2024-11-18,2026-11-18,2026-05-15,Low,False
+MIT-0011,Mission Harbor,Facilities,Network Device,Ubiquiti,Ubiquiti-762,SN98401735,User 236,Active,2022-02-28,2024-02-28,2026-05-26,High,False
+MIT-0012,Mission Atlas,Medical,Printer,HP,HP-218,SN25652763,User 273,Active,2022-11-18,2025-11-17,2026-06-05,High,True
+MIT-0013,Mission Harbor,Medical,Mobile Phone,Samsung,Samsung-887,SN86092180,User 299,Missing,2022-03-29,2024-03-28,2026-04-18,High,False
+MIT-0014,Mission Harbor,Medical,Printer,Brother,Brother-121,SN32700529,User 306,Active,2026-04-23,2029-04-22,2026-04-29,Low,False
+MIT-0015,Mission Summit,Consular,Mobile Phone,Apple,Apple-997,SN28666275,User 087,Missing,2022-03-16,2025-03-15,2026-05-12,High,False
+MIT-0016,Mission Meridian,Medical,Laptop,Lenovo,Lenovo-752,SN99994184,User 068,Repair,2024-04-04,2027-04-04,2026-04-23,Low,False
+MIT-0017,Mission Northstar,Consular,Laptop,Dell,Dell-217,SN51132434,User 322,Repair,2025-06-21,2028-06-20,2026-06-08,Low,True
+MIT-0018,Mission Summit,Regional Security,Mobile Phone,Apple,Apple-421,SN42240913,User 169,Missing,2024-02-03,2026-02-02,2026-05-23,High,False
+MIT-0019,Mission Harbor,Political-Economic,Printer,HP,HP-926,SN48857996,User 077,In Storage,2022-09-16,2026-09-15,2026-06-25,Medium,True
+MIT-0020,Mission Meridian,Facilities,Radio,Harris,Harris-740,SN15488820,User 372,In Storage,2026-04-23,2030-04-22,2026-06-18,Low,True
+MIT-0021,Mission Meridian,Facilities,Mobile Phone,Samsung,Samsung-434,SN68956994,User 052,Active,2025-03-01,2027-03-01,2026-06-21,Low,True
+MIT-0022,Mission Summit,Political-Economic,Laptop,HP,HP-414,SN76785228,User 074,Missing,2024-04-29,2028-04-28,2026-05-12,High,False
+MIT-0023,Mission Meridian,Political-Economic,Radio,Motorola,Motorola-953,SN70918908,User 048,Active,2024-11-08,2028-11-07,2026-06-21,Low,True
+MIT-0024,Mission Harbor,Medical,Laptop,HP,HP-162,SN57720680,User 120,Repair,2025-09-19,2029-09-18,2026-06-18,Low,True
+MIT-0025,Mission Harbor,Political-Economic,Laptop,HP,HP-488,SN63407460,User 344,In Storage,2021-10-27,2023-10-27,2026-06-02,High,True
+MIT-0026,Mission Meridian,Facilities,Laptop,Lenovo,Lenovo-455,SN11749361,User 006,Active,2023-11-27,2026-11-26,2026-05-15,Low,False
+MIT-0027,Mission Harbor,Medical,Radio,Harris,Harris-800,SN47216720,User 160,In Storage,2025-01-15,2028-01-15,2026-06-09,Low,True
+MIT-0028,Mission Summit,Public Diplomacy,Radio,Harris,Harris-413,SN56810732,User 178,Active,2024-12-27,2028-12-26,2026-06-09,Low,True
+MIT-0029,Mission Meridian,Political-Economic,Radio,Harris,Harris-501,SN42777833,User 045,Active,2022-08-05,2025-08-04,2026-06-01,High,True
+MIT-0030,Mission Summit,Public Diplomacy,Laptop,Lenovo,Lenovo-766,SN47413573,User 106,Active,2022-12-04,2024-12-03,2026-06-22,High,True
+MIT-0031,Mission Harbor,Facilities,Laptop,Dell,Dell-887,SN80326313,User 084,Active,2024-08-21,2028-08-20,2026-05-25,Low,False
+MIT-0032,Mission Atlas,Management,Mobile Phone,Samsung,Samsung-263,SN72814373,User 329,Missing,2025-11-08,2029-11-07,2026-05-17,High,False
+MIT-0033,Mission Atlas,Facilities,Printer,Brother,Brother-287,SN21859506,User 199,Missing,2024-08-18,2028-08-17,2026-03-07,High,False
+MIT-0034,Mission Meridian,Political-Economic,Laptop,Dell,Dell-769,SN25923716,User 034,Repair,2024-03-05,2027-03-05,2026-05-21,Low,False
+MIT-0035,Mission Summit,Medical,Mobile Phone,Apple,Apple-625,SN15349645,User 182,Repair,2025-08-04,2028-08-03,2026-05-29,Low,True
+MIT-0036,Mission Meridian,Management,Laptop,Dell,Dell-337,SN68771731,User 261,Active,2026-04-09,2029-04-08,2026-05-25,Low,False
+MIT-0037,Mission Meridian,Regional Security,Network Device,Cisco,Cisco-821,SN12225416,User 135,Repair,2023-12-12,2026-12-11,2026-06-05,Low,True
+MIT-0038,Mission Harbor,Medical,Network Device,Ubiquiti,Ubiquiti-532,SN28777535,User 200,Active,2026-03-13,2028-03-12,2026-06-18,Low,True
+MIT-0039,Mission Meridian,Medical,Laptop,Lenovo,Lenovo-225,SN37004923,User 108,Active,2022-05-06,2026-05-05,2026-06-08,High,True
+MIT-0040,Mission Atlas,Regional Security,Laptop,Dell,Dell-796,SN79024474,User 217,Repair,2025-04-29,2027-04-29,2026-06-26,Low,True
+MIT-0041,Mission Atlas,Consular,Laptop,Dell,Dell-813,SN55767929,User 293,In Storage,2022-01-18,2026-01-17,2026-06-01,High,True
+MIT-0042,Mission Meridian,Regional Security,Laptop,Lenovo,Lenovo-346,SN91959085,User 320,Repair,2026-01-09,2028-01-09,2026-06-04,Low,True
+MIT-0043,Mission Summit,Political-Economic,Laptop,HP,HP-198,SN86654305,User 328,Missing,2026-03-26,2028-03-25,2026-04-29,High,False
+MIT-0044,Mission Summit,Consular,Printer,HP,HP-353,SN96747671,User 255,Active,2022-03-11,2024-03-10,2026-05-23,High,False
+MIT-0045,Mission Harbor,Regional Security,Laptop,Lenovo,Lenovo-185,SN13707383,User 203,Active,2022-01-19,2025-01-18,2026-06-18,High,True
+MIT-0046,Mission Harbor,Facilities,Laptop,Lenovo,Lenovo-241,SN63979044,User 244,Repair,2024-11-09,2027-11-09,2026-06-22,Low,True
+MIT-0047,Mission Atlas,Consular,Laptop,Dell,Dell-870,SN80550466,User 380,Missing,2022-08-08,2025-08-07,2026-05-01,High,False
+MIT-0048,Mission Harbor,Public Diplomacy,Network Device,Cisco,Cisco-924,SN17558572,User 137,Active,2021-12-15,2024-12-14,2026-05-31,High,True
+MIT-0049,Mission Summit,Public Diplomacy,Laptop,Lenovo,Lenovo-324,SN69498400,User 049,In Storage,2023-09-22,2025-09-21,2026-06-07,High,True
+MIT-0050,Mission Northstar,Political-Economic,Laptop,Lenovo,Lenovo-625,SN32004786,User 270,Missing,2022-05-30,2025-05-29,2026-04-30,High,False
+MIT-0051,Mission Summit,Medical,Laptop,Dell,Dell-483,SN24113404,User 279,Missing,2026-04-27,2029-04-26,2026-04-27,High,False
+MIT-0052,Mission Harbor,Facilities,Laptop,HP,HP-704,SN25208678,User 268,Active,2023-12-20,2025-12-19,2026-05-15,High,False
+MIT-0053,Mission Summit,Medical,Laptop,Lenovo,Lenovo-491,SN61801229,User 334,Active,2024-04-25,2028-04-24,2026-05-06,Low,False
+MIT-0054,Mission Northstar,Public Diplomacy,Laptop,Dell,Dell-879,SN72619146,User 272,Active,2025-08-25,2029-08-24,2026-06-27,Low,True
+MIT-0055,Mission Harbor,Political-Economic,Laptop,Dell,Dell-523,SN66504367,User 106,Missing,2023-04-27,2027-04-26,2026-03-17,High,False
+MIT-0056,Mission Northstar,Medical,Laptop,Lenovo,Lenovo-867,SN14249883,User 313,In Storage,2022-11-25,2025-11-24,2026-06-11,High,True
+MIT-0057,Mission Atlas,Political-Economic,Network Device,Cisco,Cisco-984,SN28100418,User 255,Active,2022-02-05,2024-02-05,2026-06-20,High,True
+MIT-0058,Mission Summit,Facilities,Laptop,HP,HP-409,SN14038017,User 331,Repair,2023-12-17,2026-12-16,2026-05-19,Low,False
+MIT-0059,Mission Northstar,Management,Network Device,Cisco,Cisco-965,SN49207629,User 063,Missing,2023-02-01,2025-01-31,2026-03-28,High,False
+MIT-0060,Mission Northstar,Medical,Radio,Motorola,Motorola-967,SN61333204,User 225,Active,2023-08-26,2025-08-25,2026-05-06,High,False
+MIT-0061,Mission Harbor,Consular,Radio,Motorola,Motorola-974,SN42597667,User 124,Active,2023-04-04,2025-04-03,2026-05-27,High,False
+MIT-0062,Mission Northstar,Political-Economic,Printer,HP,HP-151,SN64747479,User 044,Missing,2025-12-24,2027-12-24,2026-03-28,High,False
+MIT-0063,Mission Atlas,Political-Economic,Mobile Phone,Apple,Apple-260,SN14164108,User 157,Active,2022-07-01,2025-06-30,2026-04-23,High,False
+MIT-0064,Mission Atlas,Political-Economic,Radio,Harris,Harris-918,SN74857548,User 140,Active,2025-06-17,2029-06-16,2026-05-27,Low,False
+MIT-0065,Mission Atlas,Regional Security,Mobile Phone,Apple,Apple-562,SN49721396,User 116,In Storage,2022-11-25,2024-11-24,2026-06-06,High,True
+MIT-0066,Mission Meridian,Facilities,Radio,Harris,Harris-110,SN27935883,User 372,Missing,2024-07-28,2028-07-27,2026-03-26,High,False
+MIT-0067,Mission Northstar,Regional Security,Printer,Brother,Brother-624,SN80614763,User 276,Repair,2025-03-17,2029-03-16,2026-05-31,Low,True
+MIT-0068,Mission Atlas,Medical,Radio,Motorola,Motorola-935,SN57200090,User 275,In Storage,2025-04-12,2027-04-12,2026-05-22,Low,False
+MIT-0069,Mission Atlas,Facilities,Laptop,Lenovo,Lenovo-366,SN61883454,User 024,Active,2023-02-12,2026-02-11,2026-05-06,High,False
+MIT-0070,Mission Summit,Political-Economic,Laptop,Lenovo,Lenovo-992,SN23340488,User 222,Repair,2021-11-28,2023-11-28,2026-06-23,High,True
+MIT-0071,Mission Harbor,Regional Security,Printer,Brother,Brother-681,SN42602330,User 273,Active,2025-11-25,2027-11-25,2026-05-21,Low,False
+MIT-0072,Mission Meridian,Medical,Network Device,Ubiquiti,Ubiquiti-610,SN23181377,User 183,Active,2022-10-16,2024-10-15,2026-05-11,High,False
+MIT-0073,Mission Harbor,Management,Printer,HP,HP-282,SN56095186,User 074,Active,2026-03-26,2029-03-25,2026-06-18,Low,True
+MIT-0074,Mission Summit,Facilities,Network Device,Fortinet,Fortinet-912,SN39569234,User 282,Repair,2023-11-28,2026-11-27,2026-06-07,Low,True
+MIT-0075,Mission Northstar,Regional Security,Laptop,HP,HP-711,SN69219816,User 312,Repair,2022-08-26,2026-08-25,2026-04-23,Medium,False
+MIT-0076,Mission Atlas,Consular,Radio,Harris,Harris-608,SN44972618,User 144,Active,2023-12-23,2025-12-22,2026-06-24,High,True
+MIT-0077,Mission Atlas,Facilities,Laptop,HP,HP-134,SN46629546,User 172,Active,2023-01-09,2027-01-08,2026-05-08,Low,False
+MIT-0078,Mission Atlas,Regional Security,Laptop,Dell,Dell-985,SN15289386,User 246,Active,2025-11-11,2028-11-10,2026-05-23,Low,False
+MIT-0079,Mission Atlas,Management,Laptop,Lenovo,Lenovo-265,SN65137085,User 091,Missing,2025-08-12,2027-08-12,2026-04-09,High,False
+MIT-0080,Mission Northstar,Medical,Printer,HP,HP-563,SN68577138,User 325,In Storage,2024-10-05,2027-10-05,2026-05-30,Low,True
+MIT-0081,Mission Meridian,Medical,Laptop,Dell,Dell-677,SN21270952,User 056,Repair,2023-09-21,2025-09-20,2026-05-08,High,False
+MIT-0082,Mission Northstar,Regional Security,Laptop,HP,HP-117,SN79500385,User 378,Active,2024-09-03,2028-09-02,2026-06-12,Low,True
+MIT-0083,Mission Summit,Public Diplomacy,Mobile Phone,Apple,Apple-306,SN45880888,User 135,Active,2021-09-29,2023-09-29,2026-06-23,High,True
+MIT-0084,Mission Atlas,Political-Economic,Laptop,HP,HP-792,SN39374619,User 314,Active,2023-12-02,2026-12-01,2026-06-02,Low,True
+MIT-0085,Mission Harbor,Medical,Laptop,HP,HP-654,SN68975506,User 322,In Storage,2025-07-20,2027-07-20,2026-05-19,Low,False
+MIT-0086,Mission Summit,Medical,Laptop,HP,HP-680,SN73832408,User 314,Active,2023-03-19,2026-03-18,2026-05-18,High,False
+MIT-0087,Mission Meridian,Political-Economic,Radio,Harris,Harris-855,SN91624509,User 283,Repair,2024-10-28,2028-10-27,2026-05-24,Low,False
+MIT-0088,Mission Harbor,Consular,Laptop,Lenovo,Lenovo-892,SN39528834,User 193,Active,2025-05-13,2027-05-13,2026-06-13,Low,True
+MIT-0089,Mission Northstar,Regional Security,Network Device,Fortinet,Fortinet-627,SN17345309,User 304,Active,2024-06-08,2026-06-08,2026-05-21,High,False
+MIT-0090,Mission Meridian,Consular,Radio,Harris,Harris-609,SN48913805,User 361,In Storage,2021-10-25,2023-10-25,2026-05-30,High,True
+MIT-0091,Mission Northstar,Medical,Laptop,Dell,Dell-742,SN21845380,User 242,Repair,2023-10-05,2027-10-04,2026-06-12,Low,True
+MIT-0092,Mission Harbor,Medical,Radio,Harris,Harris-647,SN45275920,User 063,Active,2025-07-01,2028-06-30,2026-06-17,Low,True
+MIT-0093,Mission Summit,Consular,Mobile Phone,Apple,Apple-371,SN57130058,User 086,In Storage,2023-01-09,2027-01-08,2026-06-04,Low,True
+MIT-0094,Mission Summit,Public Diplomacy,Mobile Phone,Samsung,Samsung-271,SN28048579,User 258,In Storage,2025-12-20,2029-12-19,2026-04-30,Low,False
+MIT-0095,Mission Meridian,Public Diplomacy,Mobile Phone,Samsung,Samsung-589,SN95991231,User 026,Active,2024-08-21,2027-08-21,2026-06-02,Low,True
+MIT-0096,Mission Atlas,Consular,Laptop,Lenovo,Lenovo-702,SN59780017,User 322,Active,2022-06-08,2024-06-07,2026-05-29,High,True
+MIT-0097,Mission Meridian,Consular,Laptop,HP,HP-251,SN42117149,User 015,Repair,2024-11-13,2026-11-13,2026-06-25,Low,True
+MIT-0098,Mission Meridian,Public Diplomacy,Network Device,Fortinet,Fortinet-309,SN14170954,User 388,Repair,2022-07-12,2026-07-11,2026-06-25,Medium,True
+MIT-0099,Mission Atlas,Facilities,Mobile Phone,Apple,Apple-948,SN74465449,User 201,In Storage,2025-06-11,2028-06-10,2026-06-10,Low,True
+MIT-0100,Mission Harbor,Management,Mobile Phone,Samsung,Samsung-935,SN76397210,User 374,Active,2022-10-02,2025-10-01,2026-05-14,High,False
+MIT-0101,Mission Summit,Regional Security,Printer,Brother,Brother-698,SN40751258,User 222,Missing,2022-11-26,2024-11-25,2026-04-28,High,False
+MIT-0102,Mission Summit,Medical,Laptop,Lenovo,Lenovo-521,SN63931793,User 203,Active,2024-02-20,2026-02-19,2026-06-06,High,True
+MIT-0103,Mission Harbor,Public Diplomacy,Radio,Motorola,Motorola-269,SN51403278,User 373,Active,2023-02-26,2027-02-25,2026-06-15,Low,True
+MIT-0104,Mission Atlas,Regional Security,Laptop,Lenovo,Lenovo-818,SN41852946,User 092,In Storage,2021-09-28,2024-09-27,2026-06-26,High,True
+MIT-0105,Mission Meridian,Consular,Laptop,Lenovo,Lenovo-883,SN27151771,User 210,Active,2022-12-12,2026-12-11,2026-05-24,Low,False
+MIT-0106,Mission Summit,Facilities,Mobile Phone,Apple,Apple-438,SN29237745,User 212,Active,2025-09-18,2028-09-17,2026-04-24,Low,False
+MIT-0107,Mission Meridian,Consular,Laptop,Lenovo,Lenovo-294,SN13445739,User 092,Repair,2025-01-21,2029-01-20,2026-06-08,Low,True
+MIT-0108,Mission Summit,Political-Economic,Mobile Phone,Samsung,Samsung-670,SN41996365,User 348,Active,2023-04-16,2027-04-15,2026-05-08,Low,False
+MIT-0109,Mission Northstar,Consular,Printer,HP,HP-335,SN72359277,User 359,In Storage,2023-02-04,2026-02-03,2026-06-07,High,True
+MIT-0110,Mission Northstar,Political-Economic,Laptop,Lenovo,Lenovo-437,SN94078793,User 128,Active,2025-02-15,2029-02-14,2026-06-05,Low,True
+MIT-0111,Mission Northstar,Regional Security,Network Device,Fortinet,Fortinet-499,SN23755011,User 367,Repair,2025-12-20,2029-12-19,2026-05-19,Low,False
+MIT-0112,Mission Summit,Public Diplomacy,Laptop,Lenovo,Lenovo-496,SN54392471,User 166,Repair,2023-06-01,2027-05-31,2026-06-20,Low,True
+MIT-0113,Mission Meridian,Medical,Radio,Harris,Harris-198,SN67851314,User 341,Repair,2025-10-13,2029-10-12,2026-06-03,Low,True
+MIT-0114,Mission Summit,Political-Economic,Laptop,HP,HP-708,SN91474813,User 381,Active,2023-07-14,2027-07-13,2026-06-15,Low,True
+MIT-0115,Mission Harbor,Consular,Laptop,Dell,Dell-295,SN26627058,User 380,Repair,2025-06-21,2029-06-20,2026-06-24,Low,True
+MIT-0116,Mission Atlas,Political-Economic,Mobile Phone,Samsung,Samsung-981,SN65532253,User 208,Missing,2021-10-10,2024-10-09,2026-03-18,High,False
+MIT-0117,Mission Atlas,Public Diplomacy,Mobile Phone,Apple,Apple-879,SN81316842,User 336,In Storage,2026-03-20,2029-03-19,2026-06-11,Low,True
+MIT-0118,Mission Meridian,Medical,Printer,HP,HP-615,SN67627283,User 258,Repair,2025-10-14,2027-10-14,2026-05-24,Low,False
+MIT-0119,Mission Atlas,Medical,Laptop,Lenovo,Lenovo-370,SN61053109,User 206,Active,2026-04-05,2028-04-04,2026-06-04,Low,True
+MIT-0120,Mission Northstar,Management,Laptop,HP,HP-753,SN35256950,User 135,In Storage,2022-01-09,2025-01-08,2026-05-23,High,False
+MIT-0121,Mission Meridian,Political-Economic,Printer,HP,HP-348,SN60147984,User 083,In Storage,2022-08-01,2025-07-31,2026-05-30,High,True
+MIT-0122,Mission Summit,Political-Economic,Mobile Phone,Samsung,Samsung-695,SN88034388,User 149,Active,2024-07-13,2028-07-12,2026-06-16,Low,True
+MIT-0123,Mission Meridian,Facilities,Network Device,Cisco,Cisco-362,SN20041547,User 105,Missing,2024-11-17,2026-11-17,2026-04-28,High,False
+MIT-0124,Mission Summit,Management,Mobile Phone,Apple,Apple-432,SN77781789,User 011,Active,2024-09-16,2028-09-15,2026-06-11,Low,True
+MIT-0125,Mission Summit,Consular,Network Device,Fortinet,Fortinet-470,SN87596016,User 390,Repair,2026-04-24,2028-04-23,2026-06-03,Low,True
+MIT-0126,Mission Atlas,Consular,Mobile Phone,Samsung,Samsung-799,SN35796007,User 181,Missing,2023-06-20,2025-06-19,2026-05-10,High,False
+MIT-0127,Mission Northstar,Medical,Laptop,Lenovo,Lenovo-596,SN19928707,User 037,Missing,2022-11-21,2024-11-20,2026-05-23,High,False
+MIT-0128,Mission Atlas,Consular,Network Device,Ubiquiti,Ubiquiti-877,SN23758916,User 233,Active,2025-10-28,2029-10-27,2026-06-14,Low,True
+MIT-0129,Mission Harbor,Regional Security,Laptop,HP,HP-775,SN41846977,User 185,Missing,2025-07-09,2028-07-08,2026-03-11,High,False
+MIT-0130,Mission Summit,Medical,Laptop,Lenovo,Lenovo-913,SN89453640,User 178,Repair,2025-10-14,2029-10-13,2026-06-27,Low,True
+MIT-0131,Mission Summit,Facilities,Mobile Phone,Samsung,Samsung-400,SN74471637,User 096,Repair,2023-04-20,2026-04-19,2026-05-22,High,False
+MIT-0132,Mission Harbor,Medical,Laptop,Dell,Dell-551,SN84162609,User 098,In Storage,2022-10-21,2025-10-20,2026-06-15,High,True
+MIT-0133,Mission Northstar,Management,Laptop,Dell,Dell-968,SN73415721,User 217,Active,2024-04-11,2028-04-10,2026-06-27,Low,True
+MIT-0134,Mission Harbor,Political-Economic,Radio,Harris,Harris-912,SN70781176,User 172,Missing,2023-07-02,2025-07-01,2026-03-15,High,False
+MIT-0135,Mission Atlas,Political-Economic,Laptop,HP,HP-643,SN13812099,User 126,Missing,2022-10-20,2026-10-19,2026-03-25,High,False
+MIT-0136,Mission Atlas,Facilities,Mobile Phone,Apple,Apple-492,SN96476270,User 099,Active,2025-07-01,2029-06-30,2026-05-13,Low,False
+MIT-0137,Mission Summit,Management,Network Device,Ubiquiti,Ubiquiti-132,SN75272972,User 355,Active,2024-11-29,2028-11-28,2026-06-09,Low,True
+MIT-0138,Mission Meridian,Medical,Radio,Harris,Harris-912,SN57328891,User 381,Active,2021-10-19,2025-10-18,2026-06-16,High,True
+MIT-0139,Mission Harbor,Political-Economic,Mobile Phone,Samsung,Samsung-945,SN35875599,User 252,In Storage,2022-09-17,2024-09-16,2026-05-22,High,False
+MIT-0140,Mission Harbor,Facilities,Laptop,Lenovo,Lenovo-394,SN55586998,User 073,Active,2026-04-18,2028-04-17,2026-06-24,Low,True
+MIT-0141,Mission Summit,Political-Economic,Laptop,HP,HP-167,SN95107748,User 290,Active,2022-01-14,2025-01-13,2026-05-28,High,True
+MIT-0142,Mission Atlas,Consular,Mobile Phone,Samsung,Samsung-686,SN88264180,User 320,Missing,2025-11-26,2028-11-25,2026-05-09,High,False
+MIT-0143,Mission Harbor,Regional Security,Laptop,Lenovo,Lenovo-519,SN49864497,User 115,Repair,2025-07-14,2027-07-14,2026-06-09,Low,True
+MIT-0144,Mission Harbor,Political-Economic,Radio,Motorola,Motorola-191,SN17984078,User 379,Active,2025-02-22,2029-02-21,2026-06-15,Low,True
+MIT-0145,Mission Summit,Medical,Radio,Harris,Harris-432,SN10677156,User 261,In Storage,2021-10-23,2023-10-23,2026-06-24,High,True
+MIT-0146,Mission Northstar,Facilities,Mobile Phone,Samsung,Samsung-265,SN25947843,User 341,Missing,2024-12-23,2028-12-22,2026-04-21,High,False
+MIT-0147,Mission Harbor,Facilities,Mobile Phone,Apple,Apple-912,SN65756068,User 273,Repair,2025-03-26,2027-03-26,2026-05-21,Low,False
+MIT-0148,Mission Meridian,Facilities,Network Device,Cisco,Cisco-490,SN68886296,User 099,Active,2025-03-29,2028-03-28,2026-05-21,Low,False
+MIT-0149,Mission Meridian,Public Diplomacy,Laptop,Lenovo,Lenovo-315,SN62710899,User 311,Missing,2023-04-15,2026-04-14,2026-03-06,High,False
+MIT-0150,Mission Northstar,Management,Network Device,Ubiquiti,Ubiquiti-342,SN19355618,User 184,Repair,2022-11-21,2026-11-20,2026-05-05,Low,False
+MIT-0151,Mission Summit,Regional Security,Mobile Phone,Apple,Apple-967,SN59898178,User 381,Active,2026-04-03,2028-04-02,2026-04-26,Low,False
+MIT-0152,Mission Atlas,Medical,Laptop,Lenovo,Lenovo-854,SN80722180,User 165,Repair,2024-05-22,2028-05-21,2026-06-11,Low,True
+MIT-0153,Mission Harbor,Consular,Printer,HP,HP-613,SN77327774,User 142,Missing,2022-10-10,2026-10-09,2026-05-21,High,False
+MIT-0154,Mission Summit,Regional Security,Laptop,HP,HP-986,SN13792191,User 311,In Storage,2024-11-08,2027-11-08,2026-06-21,Low,True
+MIT-0155,Mission Atlas,Facilities,Mobile Phone,Apple,Apple-110,SN24158282,User 201,Active,2025-12-09,2027-12-09,2026-05-05,Low,False
+MIT-0156,Mission Harbor,Public Diplomacy,Mobile Phone,Samsung,Samsung-145,SN14473093,User 171,Repair,2023-06-16,2027-06-15,2026-06-03,Low,True
+MIT-0157,Mission Northstar,Facilities,Laptop,Lenovo,Lenovo-465,SN22647439,User 124,Active,2024-10-27,2026-10-27,2026-06-02,Low,True
+MIT-0158,Mission Atlas,Political-Economic,Network Device,Cisco,Cisco-498,SN55305334,User 330,Active,2022-06-03,2026-06-02,2026-05-18,High,False
+MIT-0159,Mission Summit,Facilities,Printer,HP,HP-123,SN29305583,User 229,Active,2022-10-25,2026-10-24,2026-06-04,Low,True
+MIT-0160,Mission Meridian,Political-Economic,Mobile Phone,Apple,Apple-226,SN41276900,User 194,Active,2023-04-05,2026-04-04,2026-06-23,High,True
+MIT-0161,Mission Meridian,Political-Economic,Network Device,Cisco,Cisco-453,SN49813170,User 202,Active,2026-02-25,2030-02-24,2026-05-23,Low,False
+MIT-0162,Mission Meridian,Facilities,Laptop,Lenovo,Lenovo-256,SN18058196,User 076,Active,2022-03-30,2025-03-29,2026-06-03,High,True
+MIT-0163,Mission Summit,Political-Economic,Network Device,Cisco,Cisco-684,SN80758681,User 390,In Storage,2024-08-14,2028-08-13,2026-06-22,Low,True
+MIT-0164,Mission Harbor,Regional Security,Laptop,Dell,Dell-341,SN14087577,User 286,Missing,2024-12-09,2028-12-08,2026-04-15,High,False
+MIT-0165,Mission Meridian,Management,Mobile Phone,Apple,Apple-248,SN26573738,User 369,Active,2026-01-15,2030-01-14,2026-06-05,Low,True
+MIT-0166,Mission Atlas,Medical,Mobile Phone,Apple,Apple-184,SN11015752,User 094,Missing,2025-12-07,2028-12-06,2026-03-15,High,False
+MIT-0167,Mission Northstar,Public Diplomacy,Laptop,Dell,Dell-208,SN86856936,User 124,Missing,2025-03-05,2027-03-05,2026-03-30,High,False
+MIT-0168,Mission Northstar,Political-Economic,Network Device,Ubiquiti,Ubiquiti-271,SN73832383,User 133,Active,2023-09-11,2027-09-10,2026-06-12,Low,True
+MIT-0169,Mission Summit,Medical,Laptop,Dell,Dell-678,SN93402206,User 005,Repair,2024-12-19,2026-12-19,2026-06-24,Low,True
+MIT-0170,Mission Summit,Facilities,Laptop,Dell,Dell-729,SN34923462,User 079,In Storage,2025-06-20,2029-06-19,2026-06-25,Low,True
+MIT-0171,Mission Harbor,Medical,Laptop,Dell,Dell-766,SN55631826,User 351,Active,2025-10-04,2029-10-03,2026-06-03,Low,True
+MIT-0172,Mission Atlas,Consular,Laptop,Dell,Dell-104,SN25929568,User 051,In Storage,2022-02-19,2024-02-19,2026-06-24,High,True
+MIT-0173,Mission Northstar,Public Diplomacy,Radio,Motorola,Motorola-520,SN68740323,User 160,Missing,2025-11-26,2028-11-25,2026-03-21,High,False
+MIT-0174,Mission Northstar,Management,Laptop,HP,HP-773,SN55856018,User 291,Active,2025-10-12,2029-10-11,2026-05-01,Low,False
+MIT-0175,Mission Atlas,Management,Network Device,Cisco,Cisco-593,SN47603870,User 064,Repair,2025-02-04,2027-02-04,2026-05-04,Low,False
+MIT-0176,Mission Atlas,Political-Economic,Printer,Brother,Brother-325,SN86025157,User 375,Active,2022-12-19,2026-12-18,2026-06-10,Low,True
+MIT-0177,Mission Northstar,Management,Laptop,Lenovo,Lenovo-933,SN84553182,User 138,Active,2021-12-05,2024-12-04,2026-05-01,High,False
+MIT-0178,Mission Atlas,Facilities,Network Device,Cisco,Cisco-824,SN68356839,User 336,Missing,2024-10-03,2028-10-02,2026-03-28,High,False
+MIT-0179,Mission Harbor,Facilities,Printer,Brother,Brother-654,SN14786114,User 359,In Storage,2026-03-06,2029-03-05,2026-06-13,Low,True
+MIT-0180,Mission Atlas,Consular,Laptop,HP,HP-699,SN80036030,User 156,Repair,2022-01-02,2025-01-01,2026-05-09,High,False
+MIT-0181,Mission Northstar,Political-Economic,Laptop,Dell,Dell-590,SN94594841,User 245,Active,2022-07-26,2024-07-25,2026-05-25,High,False
+MIT-0182,Mission Summit,Political-Economic,Laptop,Dell,Dell-255,SN47845632,User 356,Missing,2025-04-10,2027-04-10,2026-04-26,High,False
+MIT-0183,Mission Harbor,Management,Network Device,Ubiquiti,Ubiquiti-160,SN69934644,User 248,Active,2021-09-12,2025-09-11,2026-06-21,High,True
+MIT-0184,Mission Harbor,Political-Economic,Laptop,HP,HP-900,SN42512905,User 210,Active,2021-12-28,2023-12-28,2026-06-03,High,True
+MIT-0185,Mission Meridian,Facilities,Network Device,Fortinet,Fortinet-597,SN84707053,User 355,Active,2022-03-23,2024-03-22,2026-06-11,High,True
+MIT-0186,Mission Atlas,Consular,Laptop,Lenovo,Lenovo-414,SN75927041,User 336,Active,2022-10-18,2026-10-17,2026-06-01,Low,True
+MIT-0187,Mission Northstar,Political-Economic,Laptop,HP,HP-342,SN19521750,User 039,Active,2025-12-10,2029-12-09,2026-06-12,Low,True
+MIT-0188,Mission Meridian,Regional Security,Laptop,Lenovo,Lenovo-272,SN14599322,User 151,Active,2024-04-17,2027-04-17,2026-04-24,Low,False
+MIT-0189,Mission Harbor,Political-Economic,Radio,Motorola,Motorola-645,SN65932952,User 297,In Storage,2023-02-12,2027-02-11,2026-06-02,Low,True
+MIT-0190,Mission Northstar,Political-Economic,Network Device,Cisco,Cisco-405,SN20131065,User 063,Missing,2022-04-01,2026-03-31,2026-05-05,High,False
+MIT-0191,Mission Northstar,Facilities,Laptop,HP,HP-960,SN15623064,User 079,Repair,2025-01-02,2027-01-02,2026-06-24,Low,True
+MIT-0192,Mission Harbor,Consular,Printer,HP,HP-580,SN80287280,User 251,Active,2022-05-06,2025-05-05,2026-05-13,High,False
+MIT-0193,Mission Northstar,Facilities,Laptop,Lenovo,Lenovo-869,SN30571191,User 258,Active,2023-04-29,2025-04-28,2026-05-20,High,False
+MIT-0194,Mission Atlas,Consular,Laptop,Lenovo,Lenovo-140,SN43064534,User 251,Repair,2024-05-19,2027-05-19,2026-05-05,Low,False
+MIT-0195,Mission Harbor,Consular,Mobile Phone,Apple,Apple-607,SN17720211,User 336,Active,2024-04-22,2028-04-21,2026-06-21,Low,True
+MIT-0196,Mission Harbor,Regional Security,Laptop,HP,HP-189,SN57021165,User 366,In Storage,2026-01-15,2029-01-14,2026-06-03,Low,True
+MIT-0197,Mission Harbor,Management,Laptop,HP,HP-259,SN26987975,User 140,Active,2025-02-05,2029-02-04,2026-06-05,Low,True
+MIT-0198,Mission Atlas,Facilities,Laptop,Dell,Dell-629,SN70051832,User 149,Repair,2023-10-13,2027-10-12,2026-05-21,Low,False
+MIT-0199,Mission Northstar,Political-Economic,Mobile Phone,Samsung,Samsung-196,SN16289021,User 005,Missing,2025-02-11,2028-02-11,2026-03-05,High,False
+MIT-0200,Mission Northstar,Management,Laptop,Dell,Dell-751,SN38599129,User 240,Repair,2025-07-17,2029-07-16,2026-05-28,Low,True
+MIT-0201,Mission Meridian,Regional Security,Laptop,Dell,Dell-632,SN17158412,User 150,Active,2024-11-14,2027-11-14,2026-06-23,Low,True
+MIT-0202,Mission Summit,Political-Economic,Laptop,HP,HP-687,SN75804575,User 259,Active,2021-10-30,2024-10-29,2026-06-24,High,True
+MIT-0203,Mission Harbor,Regional Security,Laptop,Lenovo,Lenovo-551,SN89344032,User 196,In Storage,2022-11-21,2024-11-20,2026-06-26,High,True
+MIT-0204,Mission Harbor,Consular,Radio,Motorola,Motorola-713,SN30271603,User 380,Active,2024-10-30,2028-10-29,2026-05-07,Low,False
+MIT-0205,Mission Northstar,Medical,Laptop,Lenovo,Lenovo-897,SN61673021,User 045,Active,2021-11-02,2025-11-01,2026-06-10,High,True
+MIT-0206,Mission Summit,Regional Security,Printer,HP,HP-303,SN97915262,User 215,Active,2025-09-02,2028-09-01,2026-06-21,Low,True
+MIT-0207,Mission Meridian,Medical,Laptop,Dell,Dell-235,SN61977020,User 197,Active,2023-12-15,2027-12-14,2026-06-15,Low,True
+MIT-0208,Mission Northstar,Consular,Mobile Phone,Samsung,Samsung-143,SN38184239,User 319,Active,2021-09-17,2025-09-16,2026-06-03,High,True
+MIT-0209,Mission Meridian,Medical,Laptop,Lenovo,Lenovo-682,SN22011472,User 014,Repair,2024-01-02,2026-01-01,2026-06-20,High,True
+MIT-0210,Mission Northstar,Public Diplomacy,Laptop,Lenovo,Lenovo-600,SN75507088,User 267,Active,2023-02-13,2025-02-12,2026-05-08,High,False
+MIT-0211,Mission Northstar,Political-Economic,Radio,Motorola,Motorola-592,SN67381787,User 258,Missing,2021-11-25,2023-11-25,2026-05-06,High,False
+MIT-0212,Mission Atlas,Regional Security,Mobile Phone,Samsung,Samsung-567,SN46073510,User 286,In Storage,2022-12-28,2025-12-27,2026-05-31,High,True
+MIT-0213,Mission Northstar,Political-Economic,Laptop,HP,HP-480,SN69457442,User 224,Missing,2026-03-17,2028-03-16,2026-04-20,High,False
+MIT-0214,Mission Northstar,Facilities,Radio,Motorola,Motorola-456,SN91471899,User 093,Repair,2022-01-09,2024-01-09,2026-05-03,High,False
+MIT-0215,Mission Atlas,Consular,Mobile Phone,Samsung,Samsung-267,SN27896301,User 070,Active,2024-04-19,2028-04-18,2026-06-27,Low,True
+MIT-0216,Mission Northstar,Management,Laptop,Dell,Dell-779,SN89370182,User 077,Active,2025-07-22,2028-07-21,2026-06-13,Low,True
+MIT-0217,Mission Meridian,Facilities,Laptop,Dell,Dell-881,SN18783357,User 364,Active,2023-10-06,2025-10-05,2026-06-14,High,True
+MIT-0218,Mission Harbor,Regional Security,Laptop,HP,HP-236,SN77864092,User 309,In Storage,2022-04-07,2026-04-06,2026-04-29,High,False
+MIT-0219,Mission Meridian,Medical,Mobile Phone,Samsung,Samsung-326,SN78826895,User 244,Active,2025-07-28,2029-07-27,2026-06-02,Low,True
+MIT-0220,Mission Northstar,Facilities,Printer,Brother,Brother-282,SN53875082,User 092,Repair,2021-11-20,2024-11-19,2026-05-10,High,False
+MIT-0221,Mission Harbor,Political-Economic,Mobile Phone,Apple,Apple-581,SN99014882,User 214,In Storage,2022-03-16,2024-03-15,2026-06-21,High,True
+MIT-0222,Mission Northstar,Management,Network Device,Fortinet,Fortinet-234,SN50082378,User 337,Active,2022-05-05,2025-05-04,2026-05-28,High,True
+MIT-0223,Mission Northstar,Facilities,Laptop,HP,HP-913,SN23963515,User 009,Active,2023-08-27,2025-08-26,2026-06-02,High,True
+MIT-0224,Mission Northstar,Management,Laptop,Dell,Dell-817,SN44819452,User 248,Active,2022-02-24,2026-02-23,2026-06-06,High,True
+MIT-0225,Mission Summit,Public Diplomacy,Printer,Brother,Brother-253,SN63883287,User 103,In Storage,2025-05-22,2029-05-21,2026-05-26,Low,False
+MIT-0226,Mission Summit,Consular,Mobile Phone,Samsung,Samsung-603,SN73819168,User 270,In Storage,2025-05-11,2028-05-10,2026-06-15,Low,True
+MIT-0227,Mission Summit,Management,Laptop,Dell,Dell-227,SN32659948,User 295,Active,2022-01-02,2025-01-01,2026-06-11,High,True
+MIT-0228,Mission Harbor,Management,Radio,Motorola,Motorola-180,SN18967907,User 357,Repair,2025-07-22,2027-07-22,2026-04-26,Low,False
+MIT-0229,Mission Atlas,Management,Laptop,Dell,Dell-410,SN71382032,User 021,Active,2024-06-15,2027-06-15,2026-06-07,Low,True
+MIT-0230,Mission Atlas,Political-Economic,Laptop,HP,HP-272,SN64616775,User 270,In Storage,2024-03-28,2026-03-28,2026-06-02,High,True
+MIT-0231,Mission Harbor,Consular,Network Device,Fortinet,Fortinet-794,SN36438515,User 109,Active,2025-09-25,2028-09-24,2026-06-08,Low,True
+MIT-0232,Mission Harbor,Medical,Mobile Phone,Apple,Apple-950,SN78492317,User 361,Active,2024-01-18,2028-01-17,2026-05-18,Low,False
+MIT-0233,Mission Summit,Consular,Laptop,Lenovo,Lenovo-142,SN82391174,User 235,Active,2022-11-11,2026-11-10,2026-06-11,Low,True
+MIT-0234,Mission Northstar,Regional Security,Laptop,Lenovo,Lenovo-414,SN80778367,User 354,Active,2022-04-28,2026-04-27,2026-05-09,High,False
+MIT-0235,Mission Harbor,Management,Radio,Motorola,Motorola-788,SN17475858,User 200,In Storage,2024-12-25,2026-12-25,2026-06-05,Low,True
+MIT-0236,Mission Atlas,Facilities,Laptop,HP,HP-809,SN11153733,User 001,Active,2022-08-08,2025-08-07,2026-05-28,High,True
+MIT-0237,Mission Harbor,Regional Security,Printer,HP,HP-544,SN94523306,User 126,Active,2022-03-30,2026-03-29,2026-06-17,High,True
+MIT-0238,Mission Harbor,Consular,Printer,HP,HP-309,SN94077381,User 238,Active,2026-05-06,2028-05-05,2026-06-25,Low,True
+MIT-0239,Mission Meridian,Political-Economic,Laptop,Lenovo,Lenovo-984,SN22489399,User 039,Repair,2024-04-12,2028-04-11,2026-06-12,Low,True
+MIT-0240,Mission Harbor,Management,Laptop,HP,HP-269,SN64021394,User 222,Active,2022-02-25,2026-02-24,2026-06-20,High,True
+MIT-0241,Mission Harbor,Political-Economic,Laptop,Lenovo,Lenovo-373,SN69860446,User 076,Active,2024-03-26,2028-03-25,2026-06-06,Low,True
+MIT-0242,Mission Harbor,Medical,Laptop,Dell,Dell-268,SN52697807,User 018,Active,2025-11-06,2028-11-05,2026-05-31,Low,True
+MIT-0243,Mission Summit,Management,Printer,HP,HP-371,SN11446516,User 020,Active,2023-05-28,2025-05-27,2026-06-27,High,True
+MIT-0244,Mission Summit,Regional Security,Mobile Phone,Samsung,Samsung-435,SN14302402,User 329,Repair,2024-04-18,2028-04-17,2026-06-27,Low,True
+MIT-0245,Mission Atlas,Facilities,Mobile Phone,Samsung,Samsung-289,SN35576857,User 056,Repair,2024-08-06,2027-08-06,2026-05-27,Low,False
+MIT-0246,Mission Northstar,Medical,Laptop,Dell,Dell-204,SN82705988,User 187,Missing,2024-01-20,2026-01-19,2026-03-06,High,False
+MIT-0247,Mission Meridian,Management,Mobile Phone,Samsung,Samsung-783,SN40174301,User 369,Active,2021-11-09,2024-11-08,2026-05-04,High,False
+MIT-0248,Mission Harbor,Public Diplomacy,Mobile Phone,Samsung,Samsung-175,SN25494896,User 357,Repair,2022-11-02,2024-11-01,2026-06-26,High,True
+MIT-0249,Mission Harbor,Regional Security,Laptop,HP,HP-146,SN10450035,User 147,Active,2022-11-05,2024-11-04,2026-06-14,High,True
+MIT-0250,Mission Harbor,Management,Radio,Harris,Harris-588,SN63832043,User 191,Active,2022-11-17,2024-11-16,2026-05-23,High,False
+MIT-0251,Mission Harbor,Medical,Laptop,Lenovo,Lenovo-620,SN28943249,User 355,Active,2023-07-13,2026-07-12,2026-06-08,Medium,True
+MIT-0252,Mission Atlas,Medical,Network Device,Fortinet,Fortinet-672,SN68035372,User 352,Active,2025-07-04,2028-07-03,2026-06-11,Low,True
+MIT-0253,Mission Summit,Consular,Laptop,Dell,Dell-662,SN66940994,User 114,Active,2025-02-26,2028-02-26,2026-06-25,Low,True
+MIT-0254,Mission Summit,Medical,Mobile Phone,Samsung,Samsung-273,SN33582853,User 129,Active,2024-09-12,2028-09-11,2026-05-27,Low,False
+MIT-0255,Mission Atlas,Public Diplomacy,Mobile Phone,Samsung,Samsung-575,SN59985680,User 230,In Storage,2021-11-20,2025-11-19,2026-06-11,High,True
+MIT-0256,Mission Atlas,Medical,Laptop,Lenovo,Lenovo-896,SN34772513,User 293,Active,2023-05-25,2027-05-24,2026-06-04,Low,True
+MIT-0257,Mission Northstar,Political-Economic,Laptop,Lenovo,Lenovo-100,SN36307335,User 051,Active,2024-08-14,2028-08-13,2026-06-27,Low,True
+MIT-0258,Mission Northstar,Political-Economic,Laptop,Lenovo,Lenovo-762,SN72470595,User 311,Active,2025-01-29,2029-01-28,2026-06-25,Low,True
+MIT-0259,Mission Northstar,Consular,Laptop,Lenovo,Lenovo-895,SN27818899,User 088,In Storage,2025-08-10,2029-08-09,2026-06-20,Low,True
+MIT-0260,Mission Harbor,Management,Laptop,HP,HP-207,SN56000379,User 238,Active,2023-09-21,2026-09-20,2026-06-09,Medium,True
+MIT-0261,Mission Meridian,Political-Economic,Laptop,Dell,Dell-764,SN41744463,User 102,Active,2024-03-01,2028-02-29,2026-05-18,Low,False
+MIT-0262,Mission Meridian,Management,Laptop,Lenovo,Lenovo-989,SN55805997,User 170,Active,2023-01-09,2026-01-08,2026-06-27,High,True
+MIT-0263,Mission Summit,Political-Economic,Laptop,Dell,Dell-673,SN24826761,User 091,In Storage,2022-06-30,2024-06-29,2026-06-07,High,True
+MIT-0264,Mission Meridian,Regional Security,Radio,Motorola,Motorola-297,SN73997626,User 069,Repair,2025-02-18,2028-02-18,2026-06-06,Low,True
+MIT-0265,Mission Harbor,Medical,Mobile Phone,Apple,Apple-362,SN55633892,User 024,Missing,2023-12-21,2026-12-20,2026-04-04,High,False
+MIT-0266,Mission Summit,Regional Security,Printer,HP,HP-796,SN21365608,User 078,Active,2024-10-22,2027-10-22,2026-05-14,Low,False
+MIT-0267,Mission Summit,Political-Economic,Radio,Motorola,Motorola-116,SN25293980,User 115,Repair,2023-12-04,2025-12-03,2026-06-27,High,True
+MIT-0268,Mission Harbor,Facilities,Mobile Phone,Samsung,Samsung-401,SN21966308,User 192,Missing,2024-09-09,2026-09-09,2026-04-14,High,False
+MIT-0269,Mission Summit,Medical,Radio,Harris,Harris-926,SN83588754,User 122,Missing,2024-05-25,2027-05-25,2026-03-05,High,False
+MIT-0270,Mission Meridian,Regional Security,Network Device,Cisco,Cisco-750,SN64354628,User 338,Active,2024-03-18,2028-03-17,2026-06-14,Low,True
+MIT-0271,Mission Atlas,Medical,Laptop,Lenovo,Lenovo-925,SN37085455,User 047,Active,2022-03-06,2025-03-05,2026-05-12,High,False
+MIT-0272,Mission Summit,Management,Network Device,Ubiquiti,Ubiquiti-437,SN37736726,User 378,Repair,2022-09-25,2025-09-24,2026-05-06,High,False
+MIT-0273,Mission Summit,Medical,Laptop,Lenovo,Lenovo-616,SN51978304,User 319,Active,2026-02-13,2028-02-13,2026-05-05,Low,False
+MIT-0274,Mission Northstar,Facilities,Laptop,Lenovo,Lenovo-450,SN40519958,User 106,Active,2022-04-10,2025-04-09,2026-06-09,High,True
+MIT-0275,Mission Meridian,Medical,Laptop,Lenovo,Lenovo-358,SN39097720,User 364,Active,2026-01-24,2028-01-24,2026-04-22,Low,False
+MIT-0276,Mission Summit,Medical,Radio,Motorola,Motorola-265,SN48405954,User 197,Missing,2025-03-14,2028-03-13,2026-04-25,High,False
+MIT-0277,Mission Summit,Political-Economic,Laptop,Lenovo,Lenovo-300,SN22218476,User 037,In Storage,2025-09-29,2028-09-28,2026-06-09,Low,True
+MIT-0278,Mission Northstar,Public Diplomacy,Network Device,Ubiquiti,Ubiquiti-564,SN10505278,User 113,Active,2023-12-09,2025-12-08,2026-06-22,High,True
+MIT-0279,Mission Northstar,Medical,Laptop,HP,HP-261,SN21988256,User 168,Active,2024-11-20,2028-11-19,2026-06-07,Low,True
+MIT-0280,Mission Summit,Political-Economic,Laptop,Dell,Dell-803,SN68023385,User 249,Active,2024-08-04,2027-08-04,2026-06-12,Low,True
+MIT-0281,Mission Summit,Political-Economic,Laptop,HP,HP-554,SN45841909,User 164,Active,2022-08-28,2025-08-27,2026-06-15,High,True
+MIT-0282,Mission Northstar,Management,Mobile Phone,Apple,Apple-774,SN66597158,User 128,Active,2026-04-15,2030-04-14,2026-06-20,Low,True
+MIT-0283,Mission Atlas,Management,Network Device,Cisco,Cisco-959,SN89582937,User 337,Active,2025-02-04,2029-02-03,2026-05-20,Low,False
+MIT-0284,Mission Atlas,Facilities,Radio,Motorola,Motorola-773,SN69844130,User 194,Active,2021-11-05,2023-11-05,2026-06-21,High,True
+MIT-0285,Mission Summit,Political-Economic,Laptop,Lenovo,Lenovo-520,SN96730406,User 300,Active,2021-11-18,2025-11-17,2026-05-04,High,False
+MIT-0286,Mission Northstar,Regional Security,Printer,Brother,Brother-859,SN57618630,User 271,Missing,2023-02-02,2025-02-01,2026-04-09,High,False
+MIT-0287,Mission Summit,Medical,Laptop,Dell,Dell-277,SN82037958,User 265,In Storage,2025-12-02,2027-12-02,2026-06-22,Low,True
+MIT-0288,Mission Atlas,Medical,Laptop,Dell,Dell-856,SN77546129,User 279,Active,2022-09-26,2025-09-25,2026-06-08,High,True
+MIT-0289,Mission Summit,Management,Radio,Harris,Harris-891,SN41510755,User 140,Active,2024-05-21,2027-05-21,2026-06-26,Low,True
+MIT-0290,Mission Atlas,Facilities,Laptop,Lenovo,Lenovo-336,SN47278951,User 363,Active,2024-03-15,2028-03-14,2026-05-12,Low,False
+MIT-0291,Mission Meridian,Facilities,Network Device,Cisco,Cisco-692,SN37254032,User 186,Active,2025-06-28,2028-06-27,2026-06-19,Low,True
+MIT-0292,Mission Atlas,Medical,Laptop,Lenovo,Lenovo-250,SN82234992,User 107,Repair,2025-01-25,2027-01-25,2026-06-03,Low,True
+MIT-0293,Mission Summit,Management,Network Device,Cisco,Cisco-664,SN22303334,User 349,Active,2022-05-18,2025-05-17,2026-05-15,High,False
+MIT-0294,Mission Summit,Facilities,Network Device,Cisco,Cisco-205,SN45583992,User 148,In Storage,2024-03-12,2027-03-12,2026-06-17,Low,True
+MIT-0295,Mission Harbor,Political-Economic,Mobile Phone,Apple,Apple-646,SN70967850,User 244,Repair,2026-03-19,2028-03-18,2026-05-16,Low,False
+MIT-0296,Mission Atlas,Medical,Laptop,Lenovo,Lenovo-164,SN95205595,User 129,Active,2023-02-07,2026-02-06,2026-06-11,High,True
+MIT-0297,Mission Meridian,Political-Economic,Mobile Phone,Samsung,Samsung-635,SN19563974,User 217,Active,2025-04-29,2028-04-28,2026-06-06,Low,True
+MIT-0298,Mission Atlas,Medical,Laptop,HP,HP-613,SN85515881,User 009,Missing,2025-12-23,2028-12-22,2026-03-30,High,False
+MIT-0299,Mission Harbor,Public Diplomacy,Laptop,HP,HP-497,SN67664827,User 274,Repair,2021-12-19,2024-12-18,2026-05-08,High,False
+MIT-0300,Mission Atlas,Public Diplomacy,Mobile Phone,Samsung,Samsung-174,SN89383702,User 274,In Storage,2024-07-09,2028-07-08,2026-05-06,Low,False
+MIT-0301,Mission Harbor,Political-Economic,Network Device,Fortinet,Fortinet-828,SN48062503,User 061,In Storage,2024-10-29,2027-10-29,2026-05-26,Low,False
+MIT-0302,Mission Summit,Public Diplomacy,Network Device,Cisco,Cisco-852,SN90733643,User 354,Missing,2025-04-17,2028-04-16,2026-03-28,High,False
+MIT-0303,Mission Northstar,Management,Laptop,HP,HP-431,SN29726880,User 026,Active,2023-02-15,2026-02-14,2026-06-03,High,True
+MIT-0304,Mission Meridian,Management,Laptop,HP,HP-418,SN12985321,User 224,Repair,2023-12-31,2026-12-30,2026-06-25,Low,True
+MIT-0305,Mission Summit,Public Diplomacy,Mobile Phone,Apple,Apple-397,SN66817845,User 033,Missing,2022-12-29,2026-12-28,2026-05-20,High,False
+MIT-0306,Mission Meridian,Consular,Radio,Harris,Harris-363,SN66163160,User 255,Active,2022-08-10,2026-08-09,2026-04-26,Medium,False
+MIT-0307,Mission Harbor,Regional Security,Laptop,Lenovo,Lenovo-511,SN43667476,User 307,In Storage,2024-09-10,2028-09-09,2026-06-16,Low,True
+MIT-0308,Mission Meridian,Regional Security,Radio,Harris,Harris-665,SN68803727,User 161,Active,2023-10-07,2025-10-06,2026-06-21,High,True
+MIT-0309,Mission Atlas,Political-Economic,Laptop,HP,HP-238,SN49264795,User 193,Missing,2024-07-16,2026-07-16,2026-03-21,High,False
+MIT-0310,Mission Meridian,Management,Network Device,Ubiquiti,Ubiquiti-743,SN78557205,User 001,In Storage,2025-06-05,2029-06-04,2026-05-29,Low,True
+MIT-0311,Mission Harbor,Facilities,Printer,HP,HP-228,SN19382958,User 369,Missing,2024-02-15,2026-02-14,2026-04-04,High,False
+MIT-0312,Mission Northstar,Management,Laptop,Lenovo,Lenovo-766,SN77944156,User 051,Missing,2022-01-07,2026-01-06,2026-05-14,High,False
+MIT-0313,Mission Northstar,Management,Network Device,Cisco,Cisco-936,SN49309162,User 311,In Storage,2023-01-25,2026-01-24,2026-06-20,High,True
+MIT-0314,Mission Harbor,Consular,Network Device,Cisco,Cisco-911,SN10950969,User 157,In Storage,2022-12-28,2024-12-27,2026-06-11,High,True
+MIT-0315,Mission Northstar,Regional Security,Network Device,Fortinet,Fortinet-525,SN54553411,User 014,Missing,2022-04-23,2025-04-22,2026-04-14,High,False
+MIT-0316,Mission Atlas,Public Diplomacy,Radio,Motorola,Motorola-464,SN14148682,User 055,Repair,2022-05-10,2024-05-09,2026-05-26,High,False
+MIT-0317,Mission Harbor,Regional Security,Laptop,Dell,Dell-926,SN51703667,User 029,Missing,2023-04-22,2025-04-21,2026-03-19,High,False
+MIT-0318,Mission Meridian,Regional Security,Laptop,Dell,Dell-970,SN48599151,User 364,Active,2023-06-25,2027-06-24,2026-06-01,Low,True
+MIT-0319,Mission Harbor,Management,Radio,Harris,Harris-202,SN97108742,User 275,Missing,2023-01-24,2026-01-23,2026-04-14,High,False
+MIT-0320,Mission Northstar,Medical,Radio,Motorola,Motorola-563,SN54607387,User 135,Missing,2024-02-07,2027-02-06,2026-04-15,High,False
+MIT-0321,Mission Summit,Regional Security,Laptop,Lenovo,Lenovo-396,SN79949622,User 283,Active,2025-11-13,2029-11-12,2026-06-15,Low,True
+MIT-0322,Mission Harbor,Management,Printer,Brother,Brother-432,SN51995198,User 358,Active,2023-11-21,2026-11-20,2026-06-23,Low,True
+MIT-0323,Mission Atlas,Consular,Radio,Motorola,Motorola-530,SN40245143,User 069,Active,2025-03-04,2027-03-04,2026-06-19,Low,True
+MIT-0324,Mission Meridian,Facilities,Network Device,Ubiquiti,Ubiquiti-160,SN62199176,User 041,Missing,2023-08-30,2027-08-29,2026-04-08,High,False
+MIT-0325,Mission Meridian,Public Diplomacy,Radio,Harris,Harris-716,SN19381312,User 224,Missing,2025-03-03,2029-03-02,2026-03-28,High,False
+MIT-0326,Mission Atlas,Public Diplomacy,Mobile Phone,Apple,Apple-135,SN65994170,User 006,Missing,2023-09-10,2026-09-09,2026-03-28,High,False
+MIT-0327,Mission Atlas,Management,Laptop,Dell,Dell-742,SN56397005,User 068,Active,2026-02-06,2029-02-05,2026-05-30,Low,True
+MIT-0328,Mission Northstar,Political-Economic,Laptop,HP,HP-656,SN13306814,User 070,Active,2024-06-10,2027-06-10,2026-06-23,Low,True
+MIT-0329,Mission Atlas,Medical,Laptop,Dell,Dell-125,SN10110534,User 305,Active,2024-02-09,2027-02-08,2026-06-22,Low,True
+MIT-0330,Mission Meridian,Facilities,Network Device,Ubiquiti,Ubiquiti-486,SN61855020,User 262,Active,2024-08-30,2028-08-29,2026-05-07,Low,False
+MIT-0331,Mission Harbor,Facilities,Laptop,Lenovo,Lenovo-374,SN80594438,User 334,In Storage,2022-01-24,2025-01-23,2026-05-14,High,False
+MIT-0332,Mission Harbor,Facilities,Radio,Harris,Harris-577,SN89946911,User 183,Active,2022-02-21,2026-02-20,2026-06-17,High,True
+MIT-0333,Mission Summit,Political-Economic,Mobile Phone,Apple,Apple-856,SN69176086,User 030,Missing,2025-02-28,2029-02-27,2026-05-22,High,False
+MIT-0334,Mission Northstar,Medical,Mobile Phone,Samsung,Samsung-902,SN30606424,User 366,Repair,2023-09-04,2026-09-03,2026-06-22,Medium,True
+MIT-0335,Mission Atlas,Medical,Laptop,Lenovo,Lenovo-896,SN86355383,User 359,Missing,2021-12-21,2023-12-21,2026-05-18,High,False
+MIT-0336,Mission Summit,Consular,Laptop,Dell,Dell-857,SN53480519,User 282,Active,2025-06-29,2028-06-28,2026-06-26,Low,True
+MIT-0337,Mission Meridian,Public Diplomacy,Printer,HP,HP-353,SN52020859,User 133,Repair,2025-08-21,2027-08-21,2026-05-18,Low,False
+MIT-0338,Mission Northstar,Facilities,Laptop,Lenovo,Lenovo-238,SN82781150,User 044,In Storage,2025-09-11,2027-09-11,2026-05-21,Low,False
+MIT-0339,Mission Harbor,Medical,Laptop,HP,HP-855,SN46602760,User 361,Active,2024-09-05,2027-09-05,2026-06-27,Low,True
+MIT-0340,Mission Harbor,Consular,Laptop,HP,HP-896,SN15732569,User 266,Active,2024-12-18,2027-12-18,2026-06-15,Low,True
+MIT-0341,Mission Summit,Political-Economic,Laptop,Dell,Dell-575,SN86954237,User 283,Active,2024-05-15,2026-05-15,2026-05-24,High,False
+MIT-0342,Mission Harbor,Regional Security,Mobile Phone,Samsung,Samsung-682,SN14376602,User 304,Repair,2026-01-29,2029-01-28,2026-06-13,Low,True
+MIT-0343,Mission Meridian,Medical,Laptop,HP,HP-728,SN56097921,User 042,In Storage,2024-05-27,2028-05-26,2026-06-18,Low,True
+MIT-0344,Mission Summit,Facilities,Printer,Brother,Brother-946,SN54688242,User 156,Active,2024-09-10,2028-09-09,2026-06-16,Low,True
+MIT-0345,Mission Atlas,Management,Laptop,Lenovo,Lenovo-941,SN59842551,User 218,Active,2025-09-14,2027-09-14,2026-05-02,Low,False
+MIT-0346,Mission Harbor,Public Diplomacy,Laptop,Lenovo,Lenovo-347,SN56350840,User 125,In Storage,2022-10-05,2026-10-04,2026-06-08,Low,True
+MIT-0347,Mission Summit,Public Diplomacy,Laptop,Dell,Dell-147,SN57166016,User 256,Repair,2024-12-07,2028-12-06,2026-06-09,Low,True
+MIT-0348,Mission Northstar,Regional Security,Printer,Brother,Brother-724,SN63180414,User 054,Missing,2024-06-20,2026-06-20,2026-05-06,High,False
+MIT-0349,Mission Summit,Public Diplomacy,Laptop,Lenovo,Lenovo-208,SN98455326,User 265,Missing,2024-09-07,2028-09-06,2026-04-11,High,False
+MIT-0350,Mission Northstar,Medical,Radio,Harris,Harris-716,SN32479433,User 205,Active,2022-12-24,2025-12-23,2026-05-15,High,False
+MIT-0351,Mission Meridian,Political-Economic,Network Device,Ubiquiti,Ubiquiti-151,SN23708532,User 199,In Storage,2022-03-18,2025-03-17,2026-05-28,High,True
+MIT-0352,Mission Harbor,Public Diplomacy,Network Device,Fortinet,Fortinet-899,SN91587901,User 320,Repair,2024-09-06,2028-09-05,2026-06-22,Low,True
+MIT-0353,Mission Meridian,Regional Security,Printer,Brother,Brother-392,SN38963522,User 218,Active,2021-09-25,2025-09-24,2026-05-06,High,False
+MIT-0354,Mission Summit,Public Diplomacy,Laptop,HP,HP-662,SN81119534,User 095,Active,2024-08-24,2026-08-24,2026-06-18,Medium,True
+MIT-0355,Mission Summit,Regional Security,Laptop,Dell,Dell-213,SN67352068,User 290,Missing,2021-10-13,2024-10-12,2026-03-23,High,False
+MIT-0356,Mission Meridian,Regional Security,Laptop,Dell,Dell-705,SN98309128,User 283,Active,2024-07-25,2026-07-25,2026-06-06,Medium,True
+MIT-0357,Mission Northstar,Regional Security,Laptop,HP,HP-531,SN56064309,User 371,Active,2026-03-30,2030-03-29,2026-05-16,Low,False
+MIT-0358,Mission Northstar,Medical,Network Device,Cisco,Cisco-283,SN39522921,User 007,Active,2025-11-28,2028-11-27,2026-05-31,Low,True
+MIT-0359,Mission Atlas,Consular,Printer,Brother,Brother-444,SN66038128,User 235,Active,2022-05-02,2025-05-01,2026-05-21,High,False
+MIT-0360,Mission Summit,Public Diplomacy,Mobile Phone,Apple,Apple-427,SN75631373,User 330,Active,2024-05-11,2028-05-10,2026-06-03,Low,True
+MIT-0361,Mission Northstar,Management,Laptop,Lenovo,Lenovo-382,SN32934831,User 099,Active,2023-06-29,2027-06-28,2026-05-31,Low,True
+MIT-0362,Mission Harbor,Consular,Network Device,Fortinet,Fortinet-660,SN62363766,User 100,Active,2022-03-24,2024-03-23,2026-06-08,High,True
+MIT-0363,Mission Meridian,Political-Economic,Laptop,Lenovo,Lenovo-599,SN67872359,User 207,Active,2023-08-21,2025-08-20,2026-05-10,High,False
+MIT-0364,Mission Atlas,Public Diplomacy,Mobile Phone,Samsung,Samsung-875,SN70431563,User 180,Active,2026-03-16,2030-03-15,2026-06-21,Low,True
+MIT-0365,Mission Atlas,Consular,Mobile Phone,Samsung,Samsung-342,SN95200741,User 209,Active,2022-01-17,2025-01-16,2026-04-21,High,False
+MIT-0366,Mission Harbor,Political-Economic,Laptop,Dell,Dell-781,SN52158584,User 230,Missing,2024-01-01,2027-12-31,2026-05-05,High,False
+MIT-0367,Mission Northstar,Facilities,Laptop,Dell,Dell-871,SN41282691,User 018,Active,2026-05-05,2029-05-04,2026-06-24,Low,True
+MIT-0368,Mission Harbor,Public Diplomacy,Laptop,Dell,Dell-912,SN12291836,User 028,Repair,2022-06-12,2026-06-11,2026-06-21,High,True
+MIT-0369,Mission Northstar,Medical,Laptop,Lenovo,Lenovo-161,SN92835199,User 323,Active,2024-12-13,2027-12-13,2026-06-04,Low,True
+MIT-0370,Mission Summit,Public Diplomacy,Radio,Harris,Harris-779,SN66408120,User 136,Missing,2021-09-23,2024-09-22,2026-03-01,High,False
+MIT-0371,Mission Northstar,Public Diplomacy,Laptop,Lenovo,Lenovo-713,SN10186581,User 387,Active,2024-04-27,2027-04-27,2026-05-20,Low,False
+MIT-0372,Mission Summit,Medical,Radio,Harris,Harris-141,SN80935593,User 247,Missing,2022-11-02,2024-11-01,2026-05-09,High,False
+MIT-0373,Mission Summit,Consular,Laptop,HP,HP-416,SN38166669,User 125,In Storage,2022-12-25,2026-12-24,2026-04-25,Low,False
+MIT-0374,Mission Summit,Consular,Laptop,HP,HP-442,SN57866011,User 334,In Storage,2023-06-17,2025-06-16,2026-05-28,High,True
+MIT-0375,Mission Summit,Medical,Mobile Phone,Apple,Apple-320,SN22677375,User 321,Active,2025-06-25,2027-06-25,2026-05-16,Low,False
+MIT-0376,Mission Summit,Public Diplomacy,Laptop,HP,HP-486,SN30717652,User 067,Active,2025-04-09,2028-04-08,2026-06-14,Low,True
+MIT-0377,Mission Harbor,Facilities,Laptop,Dell,Dell-762,SN68873821,User 371,In Storage,2023-05-06,2027-05-05,2026-05-30,Low,True
+MIT-0378,Mission Meridian,Medical,Laptop,HP,HP-523,SN28258179,User 321,Active,2024-08-23,2026-08-23,2026-06-10,Medium,True
+MIT-0379,Mission Meridian,Political-Economic,Mobile Phone,Samsung,Samsung-522,SN79548787,User 076,In Storage,2022-04-28,2026-04-27,2026-05-25,High,False
+MIT-0380,Mission Summit,Management,Laptop,Lenovo,Lenovo-218,SN59470301,User 126,Repair,2021-12-26,2025-12-25,2026-06-16,High,True
+MIT-0381,Mission Summit,Regional Security,Laptop,HP,HP-827,SN38892513,User 141,Active,2024-12-17,2028-12-16,2026-06-15,Low,True
+MIT-0382,Mission Harbor,Political-Economic,Mobile Phone,Samsung,Samsung-160,SN45466164,User 063,Active,2023-01-21,2027-01-20,2026-04-22,Low,False
+MIT-0383,Mission Summit,Medical,Mobile Phone,Apple,Apple-533,SN32729427,User 083,In Storage,2024-07-18,2028-07-17,2026-06-08,Low,True
+MIT-0384,Mission Summit,Facilities,Laptop,Lenovo,Lenovo-488,SN67005135,User 364,In Storage,2025-06-11,2029-06-10,2026-05-14,Low,False
+MIT-0385,Mission Harbor,Medical,Laptop,Dell,Dell-709,SN45367616,User 001,Missing,2024-03-16,2027-03-16,2026-04-28,High,False
+MIT-0386,Mission Northstar,Regional Security,Laptop,Dell,Dell-452,SN77605777,User 016,Active,2026-04-14,2029-04-13,2026-06-26,Low,True
+MIT-0387,Mission Northstar,Medical,Laptop,Lenovo,Lenovo-450,SN49365015,User 338,Active,2022-10-01,2025-09-30,2026-06-12,High,True
+MIT-0388,Mission Harbor,Political-Economic,Laptop,Lenovo,Lenovo-140,SN10699092,User 001,Missing,2026-01-23,2028-01-23,2026-05-04,High,False
+MIT-0389,Mission Meridian,Political-Economic,Laptop,Dell,Dell-320,SN76045598,User 245,Repair,2022-05-10,2026-05-09,2026-05-03,High,False
+MIT-0390,Mission Atlas,Consular,Mobile Phone,Apple,Apple-135,SN21658518,User 027,Active,2025-04-14,2029-04-13,2026-06-25,Low,True
+MIT-0391,Mission Meridian,Medical,Network Device,Fortinet,Fortinet-455,SN22956666,User 258,Active,2022-11-30,2025-11-29,2026-06-19,High,True
+MIT-0392,Mission Harbor,Public Diplomacy,Laptop,HP,HP-131,SN97870068,User 069,Active,2025-03-28,2029-03-27,2026-05-31,Low,True
+MIT-0393,Mission Harbor,Consular,Laptop,HP,HP-701,SN76865030,User 191,Repair,2022-07-09,2026-07-08,2026-06-08,Medium,True
+MIT-0394,Mission Harbor,Public Diplomacy,Mobile Phone,Apple,Apple-327,SN21917219,User 258,Missing,2022-01-12,2025-01-11,2026-04-10,High,False
+MIT-0395,Mission Atlas,Regional Security,Laptop,Lenovo,Lenovo-284,SN35830773,User 241,Active,2022-10-30,2024-10-29,2026-05-29,High,True
+MIT-0396,Mission Summit,Facilities,Mobile Phone,Samsung,Samsung-881,SN11132187,User 315,Active,2025-08-12,2028-08-11,2026-06-01,Low,True
+MIT-0397,Mission Northstar,Management,Laptop,Lenovo,Lenovo-675,SN73529994,User 256,Active,2023-02-26,2025-02-25,2026-06-27,High,True
+MIT-0398,Mission Meridian,Consular,Printer,Brother,Brother-998,SN65790285,User 067,Active,2026-01-09,2029-01-08,2026-06-09,Low,True
+MIT-0399,Mission Atlas,Consular,Radio,Motorola,Motorola-755,SN61486925,User 365,In Storage,2025-02-19,2027-02-19,2026-06-25,Low,True
+MIT-0400,Mission Northstar,Regional Security,Mobile Phone,Apple,Apple-447,SN11387144,User 366,Active,2021-12-07,2024-12-06,2026-06-11,High,True
+MIT-0401,Mission Northstar,Regional Security,Laptop,HP,HP-501,SN82448963,User 260,Missing,2025-08-29,2027-08-29,2026-05-22,High,False
+MIT-0402,Mission Meridian,Consular,Laptop,Lenovo,Lenovo-513,SN32834452,User 171,Repair,2022-09-08,2026-09-07,2026-05-29,Medium,True
+MIT-0403,Mission Atlas,Consular,Laptop,Dell,Dell-681,SN89391555,User 100,In Storage,2022-08-18,2024-08-17,2026-05-20,High,False
+MIT-0404,Mission Harbor,Regional Security,Mobile Phone,Samsung,Samsung-829,SN49914658,User 169,Active,2024-08-16,2027-08-16,2026-06-11,Low,True
+MIT-0405,Mission Atlas,Management,Mobile Phone,Samsung,Samsung-822,SN63296126,User 229,Repair,2024-12-06,2026-12-06,2026-06-27,Low,True
+MIT-0406,Mission Atlas,Regional Security,Radio,Motorola,Motorola-436,SN66973638,User 170,Repair,2026-02-20,2029-02-19,2026-04-27,Low,False
+MIT-0407,Mission Atlas,Facilities,Laptop,Dell,Dell-784,SN32564946,User 064,Missing,2024-09-07,2026-09-07,2026-04-10,High,False
+MIT-0408,Mission Atlas,Facilities,Network Device,Cisco,Cisco-462,SN95265840,User 242,In Storage,2024-03-11,2026-03-11,2026-06-07,High,True
+MIT-0409,Mission Summit,Consular,Mobile Phone,Apple,Apple-959,SN63255630,User 053,In Storage,2024-09-30,2026-09-30,2026-06-23,Low,True
+MIT-0410,Mission Meridian,Facilities,Network Device,Cisco,Cisco-528,SN27155498,User 071,Repair,2023-09-28,2027-09-27,2026-06-23,Low,True
+MIT-0411,Mission Harbor,Facilities,Laptop,Lenovo,Lenovo-924,SN76182114,User 366,Repair,2025-03-16,2029-03-15,2026-06-13,Low,True
+MIT-0412,Mission Atlas,Regional Security,Mobile Phone,Samsung,Samsung-881,SN47338248,User 169,Active,2023-08-03,2026-08-02,2026-06-08,Medium,True
+MIT-0413,Mission Northstar,Political-Economic,Network Device,Cisco,Cisco-373,SN41633170,User 181,Active,2024-08-11,2026-08-11,2026-06-24,Medium,True
+MIT-0414,Mission Summit,Consular,Laptop,HP,HP-131,SN49927936,User 147,Active,2023-12-16,2025-12-15,2026-05-26,High,False
+MIT-0415,Mission Meridian,Regional Security,Laptop,Lenovo,Lenovo-458,SN38307219,User 274,In Storage,2025-09-23,2028-09-22,2026-06-16,Low,True
+MIT-0416,Mission Harbor,Medical,Radio,Motorola,Motorola-408,SN86532039,User 114,Repair,2025-05-29,2029-05-28,2026-06-15,Low,True
+MIT-0417,Mission Meridian,Regional Security,Laptop,HP,HP-560,SN15584666,User 357,Active,2022-02-23,2024-02-23,2026-06-15,High,True
+MIT-0418,Mission Summit,Regional Security,Radio,Harris,Harris-914,SN53810895,User 019,In Storage,2026-03-31,2028-03-30,2026-05-09,Low,False
+MIT-0419,Mission Harbor,Consular,Laptop,Dell,Dell-632,SN46219505,User 115,Active,2023-01-30,2027-01-29,2026-04-27,Low,False
+MIT-0420,Mission Summit,Facilities,Laptop,HP,HP-801,SN17482521,User 378,Repair,2025-07-08,2027-07-08,2026-05-13,Low,False
+MIT-0421,Mission Summit,Management,Laptop,HP,HP-635,SN21969636,User 327,Missing,2022-12-06,2026-12-05,2026-05-23,High,False
+MIT-0422,Mission Meridian,Public Diplomacy,Mobile Phone,Apple,Apple-446,SN95655323,User 324,Active,2022-09-30,2024-09-29,2026-04-25,High,False
+MIT-0423,Mission Harbor,Political-Economic,Laptop,Dell,Dell-760,SN84739048,User 366,Active,2023-01-19,2027-01-18,2026-04-22,Low,False
+MIT-0424,Mission Harbor,Medical,Network Device,Ubiquiti,Ubiquiti-221,SN12630220,User 271,Repair,2022-08-27,2025-08-26,2026-05-08,High,False
+MIT-0425,Mission Atlas,Public Diplomacy,Radio,Harris,Harris-356,SN77438842,User 221,Missing,2024-05-21,2027-05-21,2026-03-25,High,False
+MIT-0426,Mission Meridian,Management,Laptop,Lenovo,Lenovo-563,SN71053080,User 291,In Storage,2023-09-07,2027-09-06,2026-05-27,Low,False
+MIT-0427,Mission Northstar,Regional Security,Network Device,Fortinet,Fortinet-838,SN72338419,User 390,Missing,2022-01-07,2026-01-06,2026-02-27,High,False
+MIT-0428,Mission Summit,Regional Security,Laptop,HP,HP-548,SN60269144,User 024,Repair,2024-01-03,2026-01-02,2026-06-12,High,True
+MIT-0429,Mission Meridian,Facilities,Mobile Phone,Samsung,Samsung-127,SN86539309,User 182,In Storage,2026-04-05,2030-04-04,2026-05-04,Low,False
+MIT-0430,Mission Atlas,Medical,Radio,Motorola,Motorola-910,SN23374624,User 300,Repair,2024-09-03,2028-09-02,2026-06-15,Low,True
+MIT-0431,Mission Meridian,Public Diplomacy,Radio,Harris,Harris-212,SN27320099,User 252,Repair,2023-02-18,2025-02-17,2026-06-22,High,True
+MIT-0432,Mission Meridian,Facilities,Laptop,HP,HP-950,SN12458094,User 246,Missing,2025-02-20,2028-02-20,2026-03-05,High,False
+MIT-0433,Mission Meridian,Medical,Mobile Phone,Samsung,Samsung-719,SN45353348,User 279,Active,2022-05-29,2025-05-28,2026-05-09,High,False
+MIT-0434,Mission Meridian,Public Diplomacy,Laptop,Dell,Dell-354,SN94610238,User 254,In Storage,2024-04-22,2028-04-21,2026-06-15,Low,True
+MIT-0435,Mission Summit,Regional Security,Laptop,HP,HP-212,SN38837167,User 016,Repair,2024-07-04,2027-07-04,2026-06-16,Low,True
+MIT-0436,Mission Atlas,Medical,Radio,Motorola,Motorola-827,SN44183142,User 272,In Storage,2026-02-25,2029-02-24,2026-05-29,Low,True
+MIT-0437,Mission Atlas,Public Diplomacy,Radio,Harris,Harris-961,SN86630196,User 383,In Storage,2024-11-28,2026-11-28,2026-04-26,Low,False
+MIT-0438,Mission Northstar,Medical,Laptop,HP,HP-688,SN54684116,User 193,Active,2024-10-18,2027-10-18,2026-06-14,Low,True
+MIT-0439,Mission Summit,Public Diplomacy,Radio,Motorola,Motorola-199,SN79839832,User 075,In Storage,2022-07-13,2025-07-12,2026-04-26,High,False
+MIT-0440,Mission Harbor,Consular,Laptop,Lenovo,Lenovo-624,SN82200700,User 264,Active,2025-06-07,2029-06-06,2026-06-23,Low,True
+MIT-0441,Mission Summit,Public Diplomacy,Mobile Phone,Apple,Apple-948,SN16414369,User 257,In Storage,2021-11-20,2024-11-19,2026-05-12,High,False
+MIT-0442,Mission Harbor,Consular,Mobile Phone,Apple,Apple-347,SN22834915,User 351,Active,2025-06-16,2027-06-16,2026-06-07,Low,True
+MIT-0443,Mission Summit,Medical,Laptop,HP,HP-655,SN81167542,User 195,Active,2026-01-25,2029-01-24,2026-06-20,Low,True
+MIT-0444,Mission Harbor,Public Diplomacy,Network Device,Fortinet,Fortinet-541,SN82678970,User 342,Missing,2026-02-04,2028-02-04,2026-03-09,High,False
+MIT-0445,Mission Meridian,Consular,Printer,HP,HP-269,SN33037469,User 146,In Storage,2023-01-09,2027-01-08,2026-05-02,Low,False
+MIT-0446,Mission Meridian,Facilities,Printer,Brother,Brother-161,SN88045069,User 214,Active,2023-03-02,2027-03-01,2026-05-28,Low,True
+MIT-0447,Mission Atlas,Political-Economic,Laptop,HP,HP-665,SN25191256,User 227,Missing,2022-10-14,2024-10-13,2026-05-19,High,False
+MIT-0448,Mission Meridian,Regional Security,Printer,Brother,Brother-974,SN10693816,User 166,Active,2024-05-19,2027-05-19,2026-06-02,Low,True
+MIT-0449,Mission Meridian,Political-Economic,Laptop,Dell,Dell-164,SN22751923,User 302,In Storage,2024-01-06,2026-01-05,2026-06-17,High,True
+MIT-0450,Mission Summit,Medical,Laptop,Lenovo,Lenovo-888,SN83048877,User 233,Repair,2023-07-13,2025-07-12,2026-06-05,High,True
+MIT-0451,Mission Northstar,Regional Security,Mobile Phone,Samsung,Samsung-173,SN47168393,User 104,Repair,2024-11-20,2026-11-20,2026-06-25,Low,True
+MIT-0452,Mission Meridian,Public Diplomacy,Laptop,Dell,Dell-654,SN27880006,User 227,Repair,2022-09-02,2026-09-01,2026-05-25,Medium,False
+MIT-0453,Mission Atlas,Public Diplomacy,Laptop,Lenovo,Lenovo-830,SN17950414,User 366,In Storage,2022-11-01,2025-10-31,2026-06-11,High,True
+MIT-0454,Mission Atlas,Regional Security,Network Device,Ubiquiti,Ubiquiti-429,SN60003236,User 066,Active,2026-03-21,2029-03-20,2026-05-15,Low,False
+MIT-0455,Mission Northstar,Facilities,Mobile Phone,Samsung,Samsung-629,SN45023322,User 284,In Storage,2024-04-30,2026-04-30,2026-05-05,High,False
+MIT-0456,Mission Meridian,Public Diplomacy,Printer,Brother,Brother-367,SN79533398,User 304,Active,2024-05-21,2026-05-21,2026-06-06,High,True
+MIT-0457,Mission Summit,Consular,Laptop,Dell,Dell-781,SN95718020,User 169,In Storage,2022-09-01,2025-08-31,2026-05-01,High,False
+MIT-0458,Mission Atlas,Medical,Mobile Phone,Apple,Apple-933,SN90582694,User 321,Active,2023-05-31,2026-05-30,2026-06-02,High,True
+MIT-0459,Mission Summit,Medical,Mobile Phone,Samsung,Samsung-184,SN78911286,User 385,Missing,2023-09-07,2025-09-06,2026-04-17,High,False
+MIT-0460,Mission Meridian,Medical,Radio,Harris,Harris-355,SN67820838,User 033,Repair,2022-12-18,2025-12-17,2026-05-27,High,False
+MIT-0461,Mission Meridian,Regional Security,Network Device,Cisco,Cisco-752,SN72724748,User 155,Active,2025-02-13,2027-02-13,2026-06-24,Low,True
+MIT-0462,Mission Harbor,Public Diplomacy,Laptop,HP,HP-113,SN49403864,User 232,Active,2021-12-13,2024-12-12,2026-05-31,High,True
+MIT-0463,Mission Northstar,Public Diplomacy,Laptop,HP,HP-253,SN74737166,User 225,Repair,2024-04-20,2028-04-19,2026-06-13,Low,True
+MIT-0464,Mission Summit,Regional Security,Printer,Brother,Brother-153,SN47556242,User 035,Active,2023-08-19,2025-08-18,2026-05-10,High,False
+MIT-0465,Mission Atlas,Medical,Printer,HP,HP-803,SN98231799,User 059,Repair,2024-04-05,2026-04-05,2026-05-05,High,False
+MIT-0466,Mission Atlas,Public Diplomacy,Network Device,Ubiquiti,Ubiquiti-599,SN99358550,User 123,Active,2024-03-02,2028-03-01,2026-05-14,Low,False
+MIT-0467,Mission Atlas,Consular,Network Device,Ubiquiti,Ubiquiti-864,SN34076009,User 175,Repair,2022-10-02,2025-10-01,2026-05-20,High,False
+MIT-0468,Mission Meridian,Management,Mobile Phone,Samsung,Samsung-146,SN72855413,User 092,Active,2022-04-29,2025-04-28,2026-06-13,High,True
+MIT-0469,Mission Meridian,Political-Economic,Laptop,Dell,Dell-638,SN72033783,User 286,Active,2021-10-12,2025-10-11,2026-06-12,High,True
+MIT-0470,Mission Summit,Medical,Laptop,HP,HP-433,SN80471064,User 132,Repair,2025-07-19,2027-07-19,2026-06-12,Low,True
+MIT-0471,Mission Northstar,Management,Laptop,Dell,Dell-683,SN13024143,User 261,In Storage,2023-12-17,2026-12-16,2026-05-31,Low,True
+MIT-0472,Mission Summit,Consular,Laptop,Dell,Dell-667,SN37513613,User 203,Active,2024-09-04,2027-09-04,2026-06-17,Low,True
+MIT-0473,Mission Atlas,Management,Laptop,HP,HP-113,SN72449053,User 207,In Storage,2023-08-29,2025-08-28,2026-06-16,High,True
+MIT-0474,Mission Northstar,Medical,Radio,Motorola,Motorola-286,SN67966036,User 025,Active,2025-11-14,2029-11-13,2026-05-17,Low,False
+MIT-0475,Mission Summit,Management,Network Device,Ubiquiti,Ubiquiti-295,SN92196876,User 237,In Storage,2026-01-28,2030-01-27,2026-05-15,Low,False
+MIT-0476,Mission Northstar,Public Diplomacy,Laptop,Dell,Dell-756,SN96317782,User 373,Active,2024-12-02,2026-12-02,2026-05-25,Low,False
+MIT-0477,Mission Summit,Political-Economic,Mobile Phone,Apple,Apple-465,SN62204300,User 035,Active,2025-10-30,2029-10-29,2026-06-23,Low,True
+MIT-0478,Mission Northstar,Public Diplomacy,Mobile Phone,Apple,Apple-844,SN68604863,User 042,Repair,2025-03-05,2029-03-04,2026-05-27,Low,False
+MIT-0479,Mission Atlas,Facilities,Mobile Phone,Samsung,Samsung-879,SN89979182,User 024,Active,2023-06-08,2027-06-07,2026-06-18,Low,True
+MIT-0480,Mission Summit,Political-Economic,Network Device,Cisco,Cisco-193,SN91325831,User 302,Active,2022-12-28,2024-12-27,2026-05-05,High,False
+MIT-0481,Mission Harbor,Management,Laptop,Lenovo,Lenovo-971,SN87612654,User 181,In Storage,2024-01-04,2026-01-03,2026-06-05,High,True
+MIT-0482,Mission Northstar,Public Diplomacy,Laptop,Dell,Dell-394,SN10587753,User 251,Repair,2022-07-04,2025-07-03,2026-06-08,High,True
+MIT-0483,Mission Meridian,Facilities,Laptop,Lenovo,Lenovo-282,SN38494901,User 386,Repair,2024-12-05,2028-12-04,2026-05-11,Low,False
+MIT-0484,Mission Harbor,Facilities,Network Device,Fortinet,Fortinet-770,SN19719574,User 362,Active,2022-10-25,2025-10-24,2026-06-08,High,True
+MIT-0485,Mission Atlas,Public Diplomacy,Radio,Harris,Harris-637,SN32042573,User 376,Active,2024-11-15,2027-11-15,2026-06-18,Low,True
+MIT-0486,Mission Meridian,Political-Economic,Mobile Phone,Samsung,Samsung-121,SN69227482,User 276,Repair,2022-01-09,2025-01-08,2026-06-08,High,True
+MIT-0487,Mission Meridian,Regional Security,Laptop,Dell,Dell-828,SN32480680,User 331,Active,2023-06-28,2025-06-27,2026-06-14,High,True
+MIT-0488,Mission Summit,Management,Network Device,Cisco,Cisco-706,SN27835990,User 111,Missing,2025-05-27,2029-05-26,2026-03-15,High,False
+MIT-0489,Mission Meridian,Consular,Radio,Motorola,Motorola-140,SN52673000,User 281,Active,2026-04-03,2028-04-02,2026-05-08,Low,False
+MIT-0490,Mission Harbor,Facilities,Laptop,Lenovo,Lenovo-732,SN26218577,User 318,Missing,2022-05-23,2025-05-22,2026-03-28,High,False
+MIT-0491,Mission Harbor,Medical,Mobile Phone,Apple,Apple-408,SN30292575,User 156,Repair,2024-03-11,2026-03-11,2026-05-10,High,False
+MIT-0492,Mission Summit,Public Diplomacy,Laptop,HP,HP-804,SN77970907,User 250,Repair,2022-08-29,2026-08-28,2026-05-26,Medium,False
+MIT-0493,Mission Meridian,Consular,Laptop,Lenovo,Lenovo-489,SN76206810,User 099,Active,2023-10-14,2027-10-13,2026-05-30,Low,True
+MIT-0494,Mission Harbor,Regional Security,Laptop,HP,HP-189,SN62175195,User 212,In Storage,2024-05-08,2027-05-08,2026-06-09,Low,True
+MIT-0495,Mission Harbor,Management,Network Device,Cisco,Cisco-375,SN95974251,User 232,Repair,2024-09-27,2026-09-27,2026-06-01,Low,True
+MIT-0496,Mission Harbor,Regional Security,Radio,Motorola,Motorola-549,SN36813189,User 289,Active,2022-10-25,2024-10-24,2026-06-27,High,True
+MIT-0497,Mission Meridian,Consular,Laptop,HP,HP-796,SN90585529,User 155,Active,2023-04-11,2027-04-10,2026-06-26,Low,True
+MIT-0498,Mission Summit,Political-Economic,Mobile Phone,Apple,Apple-224,SN37993395,User 229,Missing,2022-01-20,2025-01-19,2026-03-06,High,False
+MIT-0499,Mission Northstar,Facilities,Mobile Phone,Samsung,Samsung-553,SN18284735,User 175,Missing,2024-01-06,2027-01-05,2026-03-10,High,False
+MIT-0500,Mission Summit,Regional Security,Laptop,HP,HP-337,SN46854571,User 287,Active,2023-01-21,2025-01-20,2026-06-05,High,True
